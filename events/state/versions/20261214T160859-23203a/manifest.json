@@ -1,0 +1,13 @@
+{
+ "approved_at": "2026-12-14T16:08:59.636877+00:00",
+ "base_version": null,
+ "created_at": "2026-12-14T16:08:59.636877+00:00",
+ "dataset_sha256": "3747b962dfc510f38f9e74bcefe69fffd2620f24b8e580ec69170775d02fd668",
+ "events": 30,
+ "feed_sha256": "539fd5aa1dd9f4b205b6cc9bf69a878de230bee1b506c06bf2f9eeb735e3e89c",
+ "kind": "approved",
+ "proposal_id": "20261214T160328-e1b97b",
+ "published_to_pages": false,
+ "source_checked_at": "2026-12-14T16:03:28.259603+00:00",
+ "version": "20261214T160859-23203a"
+}
