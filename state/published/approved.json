@@ -1,0 +1,1250 @@
+{
+ "generated_at": "2026-12-14T14:52:52.404807+00:00",
+ "productions": [
+  {
+   "category": "Community Event / Theatre",
+   "id": "grp-48549a255f",
+   "performances": [
+    {
+     "booking_label": "Booking / reservation details",
+     "booking_url": "https://www.ticketsource.com/booking/t-plodnll",
+     "cutoff": "2026-12-15T19:00:00+00:00",
+     "date": "2026-12-15",
+     "doors": null,
+     "id": "mt-27781",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/play-reading-group-40/"
+    }
+   ],
+   "summary": "Community Event / Theatre at the Marine Theatre, Lyme Regis. Free entry.",
+   "title": "Play reading group"
+  },
+  {
+   "category": "Theatre",
+   "id": "grp-b30fc0800e",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-jxjqmnl",
+     "cutoff": "2026-12-18T19:00:00+00:00",
+     "date": "2026-12-18",
+     "doors": "6:00 P.M.",
+     "id": "mt-27660",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/miracle-on-34th-street-2/"
+    },
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-vxjpqem",
+     "cutoff": "2026-12-19T19:00:00+00:00",
+     "date": "2026-12-19",
+     "doors": "6:00 P.M.",
+     "id": "mt-27666",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/miracle-on-34th-street-3/"
+    },
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-yzgdkae",
+     "cutoff": "2026-12-20T14:00:00+00:00",
+     "date": "2026-12-20",
+     "doors": "1:00 P.M.",
+     "id": "mt-27669",
+     "status": null,
+     "time": "14:00",
+     "url": "https://www.marinetheatre.com/miracle-on-34th-street-4/"
+    },
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-ejqxvag",
+     "cutoff": "2026-12-20T19:00:00+00:00",
+     "date": "2026-12-20",
+     "doors": "6:00 P.M.",
+     "id": "mt-27672",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/miracle-on-34th-street-5/"
+    },
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-aaydkay",
+     "cutoff": "2026-12-21T19:00:00+00:00",
+     "date": "2026-12-21",
+     "doors": "6:00 P.M.",
+     "id": "mt-27675",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/miracle-on-34th-street-6/"
+    },
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-kdpqmda",
+     "cutoff": "2026-12-22T19:00:00+00:00",
+     "date": "2026-12-22",
+     "doors": "6:00 P.M.",
+     "id": "mt-27678",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/miracle-on-34th-street-7/"
+    }
+   ],
+   "summary": "Theatre at the Marine Theatre, Lyme Regis.",
+   "title": "Miracle on 34th Street"
+  },
+  {
+   "category": "Cinema",
+   "id": "grp-d2fdb52a9a",
+   "performances": [
+    {
+     "booking_label": null,
+     "booking_url": null,
+     "cutoff": "2026-12-23T19:15:00+00:00",
+     "date": "2026-12-23",
+     "doors": "6:15 P.M.",
+     "id": "mt-27870",
+     "status": "sold_out",
+     "time": "19:15",
+     "url": "https://www.marinetheatre.com/elf/"
+    }
+   ],
+   "summary": "Cinema at the Marine Theatre, Lyme Regis. Free entry.",
+   "title": "Elf"
+  },
+  {
+   "category": "Music",
+   "id": "grp-5b6c7f3235",
+   "performances": [
+    {
+     "booking_label": null,
+     "booking_url": null,
+     "cutoff": "2026-12-27T14:00:00+00:00",
+     "date": "2026-12-27",
+     "doors": "2:00 P.M.",
+     "id": "mt-27369",
+     "status": null,
+     "time": "14:00",
+     "url": "https://www.marinetheatre.com/the-sunday-sessions-71/"
+    },
+    {
+     "booking_label": null,
+     "booking_url": null,
+     "cutoff": "2027-01-24T14:00:00+00:00",
+     "date": "2027-01-24",
+     "doors": "2:00 P.M.",
+     "id": "mt-28185",
+     "status": null,
+     "time": "14:00",
+     "url": "https://www.marinetheatre.com/the-sunday-sessions-72/"
+    },
+    {
+     "booking_label": null,
+     "booking_url": null,
+     "cutoff": "2027-02-21T14:00:00+00:00",
+     "date": "2027-02-21",
+     "doors": "2:00 P.M.",
+     "id": "mt-28187",
+     "status": null,
+     "time": "14:00",
+     "url": "https://www.marinetheatre.com/the-sunday-sessions-73/"
+    },
+    {
+     "booking_label": null,
+     "booking_url": null,
+     "cutoff": "2027-03-21T14:00:00+00:00",
+     "date": "2027-03-21",
+     "doors": "2:00 P.M.",
+     "id": "mt-28189",
+     "status": null,
+     "time": "14:00",
+     "url": "https://www.marinetheatre.com/the-sunday-sessions-74/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis. Free entry.",
+   "title": "THE SUNDAY SESSIONS"
+  },
+  {
+   "category": "Theatre",
+   "id": "grp-5c5421f2f0",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-yzeomkl",
+     "cutoff": "2026-12-28T19:30:00+00:00",
+     "date": "2026-12-28",
+     "doors": "6:30 P.M.",
+     "id": "mt-27597",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/living-spit-presents-its-beginning-to-look-a-lot-like-quizmas/"
+    }
+   ],
+   "summary": "Theatre at the Marine Theatre, Lyme Regis.",
+   "title": "Living Spit Presents: It’s Beginning to Look a Lot Like Quizmas!"
+  },
+  {
+   "category": "Cinema",
+   "id": "grp-e9d21ff9f4",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-kdznemk",
+     "cutoff": "2026-12-29T19:00:00+00:00",
+     "date": "2026-12-29",
+     "doors": "6:30 P.M.",
+     "id": "mt-28159",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/ebenezer/"
+    },
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-vxzgoaz",
+     "cutoff": "2026-12-30T14:00:00+00:00",
+     "date": "2026-12-30",
+     "doors": "1:30 P.M.",
+     "id": "mt-28163",
+     "status": null,
+     "time": "14:00",
+     "url": "https://www.marinetheatre.com/ebenezer-2/"
+    }
+   ],
+   "summary": "Cinema at the Marine Theatre, Lyme Regis.",
+   "title": "Ebenezer"
+  },
+  {
+   "category": "Music",
+   "id": "grp-e05c33ce85",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-njdndrd",
+     "cutoff": "2026-12-31T20:00:00+00:00",
+     "date": "2026-12-31",
+     "doors": "8:00 P.M.",
+     "id": "mt-27809",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/the-1980s-new-years-eve-party/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "The 1980s New Year’s Eve Party"
+  },
+  {
+   "category": "Music",
+   "id": "grp-baaf8f3575",
+   "performances": [
+    {
+     "booking_label": null,
+     "booking_url": null,
+     "cutoff": "2027-01-07T19:30:00+00:00",
+     "date": "2027-01-07",
+     "doors": "7:30 P.M.",
+     "id": "mt-28217",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/the-shanty-sessions-61/"
+    },
+    {
+     "booking_label": null,
+     "booking_url": null,
+     "cutoff": "2027-02-04T19:30:00+00:00",
+     "date": "2027-02-04",
+     "doors": "7:30 P.M.",
+     "id": "mt-28219",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/the-shanty-sessions-62/"
+    },
+    {
+     "booking_label": null,
+     "booking_url": null,
+     "cutoff": "2027-03-11T19:30:00+00:00",
+     "date": "2027-03-11",
+     "doors": "7:30 P.M.",
+     "id": "mt-28221",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/the-shanty-sessions-63/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis. Free entry.",
+   "title": "THE SHANTY SESSIONS"
+  },
+  {
+   "category": "Talk",
+   "id": "grp-aec7aabd0d",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-ejzooeq",
+     "cutoff": "2027-01-09T19:30:00+00:00",
+     "date": "2027-01-09",
+     "doors": "6:30 P.M.",
+     "id": "mt-28233",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/so-you-want-to-be-creative/"
+    }
+   ],
+   "summary": "Talk at the Marine Theatre, Lyme Regis.",
+   "title": "So, You Want To Be Creative?"
+  },
+  {
+   "category": "Cinema",
+   "id": "grp-ae1ca07758",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-xdzkqnv",
+     "cutoff": "2027-01-14T19:00:00+00:00",
+     "date": "2027-01-14",
+     "doors": "6:30 P.M.",
+     "id": "mt-28166",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/wicker/"
+    }
+   ],
+   "summary": "Cinema at the Marine Theatre, Lyme Regis.",
+   "title": "Wicker"
+  },
+  {
+   "category": "Comedy",
+   "id": "grp-45dbf28b30",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-rzaggqq",
+     "cutoff": "2027-01-15T20:00:00+00:00",
+     "date": "2027-01-15",
+     "doors": "7:00 P.M.",
+     "id": "mt-28081",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/lyme-regis-comedy-club-39/"
+    }
+   ],
+   "summary": "Comedy at the Marine Theatre, Lyme Regis.",
+   "title": "Lyme Regis Comedy Club"
+  },
+  {
+   "category": "Music",
+   "id": "grp-f54e8bee40",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-njddllj",
+     "cutoff": "2027-01-16T20:00:00+00:00",
+     "date": "2027-01-16",
+     "doors": "7:00 P.M.",
+     "id": "mt-27654",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/sound-of-the-sirens/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Sound of the Sirens"
+  },
+  {
+   "category": "Cinema",
+   "id": "grp-b4c77b3a05",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-vxzgolm",
+     "cutoff": "2027-01-21T19:00:00+00:00",
+     "date": "2027-01-21",
+     "doors": "6:30 P.M.",
+     "id": "mt-28170",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/a-talent-for-murder/"
+    }
+   ],
+   "summary": "Cinema at the Marine Theatre, Lyme Regis.",
+   "title": "A Talent for Murder"
+  },
+  {
+   "category": "dining / Music",
+   "id": "grp-71730773bb",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/marine-theatre/burns-night/e-rvdvprj",
+     "cutoff": "2027-01-23T19:00:00+00:00",
+     "date": "2027-01-23",
+     "doors": "7:00 P.M.",
+     "id": "mt-27990",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/burns-night-3/"
+    }
+   ],
+   "summary": "dining / Music at the Marine Theatre, Lyme Regis.",
+   "title": "Burns Night"
+  },
+  {
+   "category": "Cinema",
+   "id": "grp-ce7114512e",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-jxvnykl",
+     "cutoff": "2027-01-28T19:00:00+00:00",
+     "date": "2027-01-28",
+     "doors": "6:30 P.M.",
+     "id": "mt-28175",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/pressure/"
+    }
+   ],
+   "summary": "Cinema at the Marine Theatre, Lyme Regis.",
+   "title": "Pressure"
+  },
+  {
+   "category": "Music",
+   "id": "grp-6b05ec68d7",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.co.uk/booking/t-ejjqnad",
+     "cutoff": "2027-01-29T20:00:00+00:00",
+     "date": "2027-01-29",
+     "doors": "7:00 P.M.",
+     "id": "mt-26509",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/ben-and-tom-waters-2/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Ben and Tom Waters"
+  },
+  {
+   "category": "Music",
+   "id": "grp-df784771f0",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-plyelpv",
+     "cutoff": "2027-01-30T20:00:00+00:00",
+     "date": "2027-01-30",
+     "doors": "7:00 P.M.",
+     "id": "mt-28137",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/the-phogues/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "The Phogues"
+  },
+  {
+   "category": "Comedy",
+   "id": "grp-bb12fdad82",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.co.uk/booking/t-oejpnkq",
+     "cutoff": "2027-02-05T19:30:00+00:00",
+     "date": "2027-02-05",
+     "doors": "6:30 P.M.",
+     "id": "mt-26063",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/tommy-cooper-have-i-got-time-for-more/"
+    }
+   ],
+   "summary": "Comedy at the Marine Theatre, Lyme Regis.",
+   "title": "Tommy Cooper – Have I got time for more?"
+  },
+  {
+   "category": "Music",
+   "id": "grp-8e8ccf4c0f",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-rzjkxxn",
+     "cutoff": "2027-02-06T20:00:00+00:00",
+     "date": "2027-02-06",
+     "doors": "7:00 P.M.",
+     "id": "mt-27855",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/billy-lockett/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Billy Lockett"
+  },
+  {
+   "category": "Comedy",
+   "id": "grp-f05839bbb6",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-ejzqzlz",
+     "cutoff": "2027-02-07T20:00:00+00:00",
+     "date": "2027-02-07",
+     "doors": "7:00 P.M.",
+     "id": "mt-28027",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/josh-pugh-ha-ha-yeah-sound/"
+    }
+   ],
+   "summary": "Comedy at the Marine Theatre, Lyme Regis.",
+   "title": "Josh Pugh: Ha Ha, Yeah Sound"
+  },
+  {
+   "category": "Talk",
+   "id": "grp-b3d0dc3d18",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-ejzopxk",
+     "cutoff": "2027-02-11T19:30:00+00:00",
+     "date": "2027-02-11",
+     "doors": "6:30 P.M.",
+     "id": "mt-28241",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/a-guide-to-the-unconformity-horatio-morpurgo/"
+    }
+   ],
+   "summary": "Talk at the Marine Theatre, Lyme Regis.",
+   "title": "A Guide to the Unconformity – Horatio Morpurgo"
+  },
+  {
+   "category": "Music",
+   "id": "grp-cae6e98be8",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-zoxpvap",
+     "cutoff": "2027-02-12T20:00:00+00:00",
+     "date": "2027-02-12",
+     "doors": "7:00 P.M.",
+     "id": "mt-27988",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/the-herbaliser-band/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "The Herbaliser Band"
+  },
+  {
+   "category": "Screening / Theatre",
+   "id": "grp-f8f3d6eb63",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-yzpjreq",
+     "cutoff": "2027-02-13T19:15:00+00:00",
+     "date": "2027-02-13",
+     "doors": "6:15 P.M.",
+     "id": "mt-28261",
+     "status": null,
+     "time": "19:15",
+     "url": "https://www.marinetheatre.com/national-theatre-live-hay-fever/"
+    }
+   ],
+   "summary": "Screening / Theatre at the Marine Theatre, Lyme Regis.",
+   "title": "National Theatre Live – Hay Fever"
+  },
+  {
+   "category": "Music",
+   "id": "grp-f34d515ec2",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-kdznznx",
+     "cutoff": "2027-02-18T20:00:00+00:00",
+     "date": "2027-02-18",
+     "doors": "7:00 P.M.",
+     "id": "mt-28153",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/the-bays/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "The Bays"
+  },
+  {
+   "category": "Music",
+   "id": "grp-68938d987d",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-glzezey",
+     "cutoff": "2027-02-20T20:00:00+00:00",
+     "date": "2027-02-20",
+     "doors": "7:00 P.M.",
+     "id": "mt-28072",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/katherine-priddy/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Katherine Priddy"
+  },
+  {
+   "category": "Music",
+   "id": "grp-d0e0cc4f2a",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-vxznqzp",
+     "cutoff": "2027-02-26T20:00:00+00:00",
+     "date": "2027-02-26",
+     "doors": "7:00 P.M.",
+     "id": "mt-28191",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/steve-knightley-daniel-salvatore-from-the-sanctuary-to-the-stage/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Steve Knightley & Daniel Salvatore: From the Sanctuary to the Stage"
+  },
+  {
+   "category": "Comedy",
+   "id": "grp-d7b852c00c",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-oezapvg",
+     "cutoff": "2027-02-27T20:00:00+00:00",
+     "date": "2027-02-27",
+     "doors": "7:00 P.M.",
+     "id": "mt-28087",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/lyme-regis-comedy-club-40/"
+    }
+   ],
+   "summary": "Comedy at the Marine Theatre, Lyme Regis.",
+   "title": "Lyme Regis Comedy Club"
+  },
+  {
+   "category": "Music",
+   "id": "grp-562ea49aca",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-ejzkmka",
+     "cutoff": "2027-03-04T19:30:00+00:00",
+     "date": "2027-03-04",
+     "doors": "6:30 P.M.",
+     "id": "mt-27919",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/tony-christie-the-great-farewell/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Tony Christie – The Great Farewell"
+  },
+  {
+   "category": "Comedy",
+   "id": "grp-989b44e28a",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.co.uk/booking/t-mjjjrda",
+     "cutoff": "2027-03-05T19:30:00+00:00",
+     "date": "2027-03-05",
+     "doors": "6:30 P.M.",
+     "id": "mt-26354",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/charlie-baker-go-get-it/"
+    }
+   ],
+   "summary": "Comedy at the Marine Theatre, Lyme Regis.",
+   "title": "Charlie Baker: Go Get It"
+  },
+  {
+   "category": "Music",
+   "id": "grp-a92a10b5c0",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-aalladp",
+     "cutoff": "2027-03-06T20:00:00+00:00",
+     "date": "2027-03-06",
+     "doors": "8:00 P.M.",
+     "id": "mt-28042",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/colin-dale/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Colin Dale"
+  },
+  {
+   "category": "Comedy",
+   "id": "grp-d0d7be31c3",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-aazgemx",
+     "cutoff": "2027-03-12T20:00:00+00:00",
+     "date": "2027-03-12",
+     "doors": "7:00 P.M.",
+     "id": "mt-27535",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/paul-sinha-2-sinha-lifetime/"
+    }
+   ],
+   "summary": "Comedy at the Marine Theatre, Lyme Regis.",
+   "title": "Paul Sinha: 2 Sinha Lifetime"
+  },
+  {
+   "category": "Music",
+   "id": "grp-351f3eaaa3",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-oevkrzp",
+     "cutoff": "2027-03-13T20:00:00+00:00",
+     "date": "2027-03-13",
+     "doors": "7:00 P.M.",
+     "id": "mt-27834",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/oysterbands-john-jones-ray-cooper-al-scott/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Oysterband’s John Jones, Ray Cooper & Al Scott"
+  },
+  {
+   "category": "Poetry / Talk",
+   "id": "grp-472c33ddd7",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.co.uk/booking/t-qmjqezk",
+     "cutoff": "2027-03-14T19:30:00+00:00",
+     "date": "2027-03-14",
+     "doors": "6:30 P.M.",
+     "id": "mt-26109",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/hollie-mcnish-3/"
+    }
+   ],
+   "summary": "Poetry / Talk at the Marine Theatre, Lyme Regis.",
+   "title": "Hollie McNish"
+  },
+  {
+   "category": "Screening / Theatre",
+   "id": "grp-5a3f99578e",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-ldvlyvd",
+     "cutoff": "2027-03-18T19:00:00+00:00",
+     "date": "2027-03-18",
+     "doors": "6:00 P.M.",
+     "id": "mt-28270",
+     "status": null,
+     "time": "19:00",
+     "url": "https://www.marinetheatre.com/national-theatre-live-whos-afraid-of-virginia-woolf/"
+    }
+   ],
+   "summary": "Screening / Theatre at the Marine Theatre, Lyme Regis.",
+   "title": "National Theatre Live – Who’s Afraid of Virginia Woolf?"
+  },
+  {
+   "category": "Music / Talk",
+   "id": "grp-de694d5f64",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.co.uk/booking/t-qmmmvpx",
+     "cutoff": "2027-03-19T20:00:00+00:00",
+     "date": "2027-03-19",
+     "doors": "7:00 P.M.",
+     "id": "mt-26321",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/tom-meighan-the-original-voice-of-kasabian/"
+    }
+   ],
+   "summary": "Music / Talk at the Marine Theatre, Lyme Regis.",
+   "title": "Tom Meighan – The Original Voice Of Kasabian"
+  },
+  {
+   "category": "Music",
+   "id": "grp-c7744ad209",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-jxrmdgo",
+     "cutoff": "2027-03-20T19:30:00+00:00",
+     "date": "2027-03-20",
+     "doors": "6:30 P.M.",
+     "id": "mt-27371",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/beatles-complete-2/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Beatles Complete"
+  },
+  {
+   "category": "Music",
+   "id": "grp-dacf8d4436",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-njvyeep",
+     "cutoff": "2027-03-25T20:00:00+00:00",
+     "date": "2027-03-25",
+     "doors": "7:00 P.M.",
+     "id": "mt-28061",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/the-brothers-gillespie/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "The Brothers Gillespie"
+  },
+  {
+   "category": "Music",
+   "id": "grp-38583c9211",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-ldvlqrm",
+     "cutoff": "2027-03-26T20:00:00+00:00",
+     "date": "2027-03-26",
+     "doors": "8:00 P.M.",
+     "id": "mt-28247",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/mad-professor/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Mad Professor"
+  },
+  {
+   "category": "Music",
+   "id": "grp-f40754c7fb",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-jxvjxdp",
+     "cutoff": "2027-04-01T20:00:00+01:00",
+     "date": "2027-04-01",
+     "doors": "7:00 P.M.",
+     "id": "mt-28012",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/man-of-the-world-the-music-of-peter-green/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Man of the World: The Music of Peter Green"
+  },
+  {
+   "category": "Comedy / Music / Poetry",
+   "id": "grp-bf40133fb9",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-aalogzz",
+     "cutoff": "2027-04-02T20:00:00+01:00",
+     "date": "2027-04-02",
+     "doors": "7:00 P.M.",
+     "id": "mt-28093",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/john-hegley-biscuit-of-destiny/"
+    }
+   ],
+   "summary": "Comedy / Music / Poetry at the Marine Theatre, Lyme Regis.",
+   "title": "John Hegley: Biscuit of Destiny"
+  },
+  {
+   "category": "Comedy / Poetry",
+   "id": "grp-e2c74cea9e",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-oezdvkv",
+     "cutoff": "2027-04-10T20:00:00+01:00",
+     "date": "2027-04-10",
+     "doors": "7:00 P.M.",
+     "id": "mt-28194",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/alistair-mcgowan-like-never-before/"
+    }
+   ],
+   "summary": "Comedy / Poetry at the Marine Theatre, Lyme Regis.",
+   "title": "Alistair McGowan: Like Never Before"
+  },
+  {
+   "category": "Music",
+   "id": "grp-68fcb52c87",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-xdzjgjl",
+     "cutoff": "2027-04-16T20:00:00+01:00",
+     "date": "2027-04-16",
+     "doors": "7:00 P.M.",
+     "id": "mt-28102",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/the-marrakesh-express/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "The Marrakesh Express"
+  },
+  {
+   "category": "Music",
+   "id": "grp-e396cbfd8f",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-ejzevdj",
+     "cutoff": "2027-04-23T20:00:00+01:00",
+     "date": "2027-04-23",
+     "doors": "7:00 P.M.",
+     "id": "mt-28197",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/the-bluetones-2/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "The Bluetones"
+  },
+  {
+   "category": "Music",
+   "id": "grp-d9b8473e39",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-kdzjjxv",
+     "cutoff": "2027-05-09T19:30:00+01:00",
+     "date": "2027-05-09",
+     "doors": "6:30 P.M.",
+     "id": "mt-28223",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/sam-sweeney-and-grace-smith/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Sam Sweeney and Grace Smith"
+  },
+  {
+   "category": "Music",
+   "id": "grp-a3114c800b",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-qmyoaxd",
+     "cutoff": "2027-05-13T20:00:00+01:00",
+     "date": "2027-05-13",
+     "doors": "7:00 P.M.",
+     "id": "mt-28141",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/tj-johnson-his-band-outlaw-jazz/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "TJ JOHNSON & his Band – “Outlaw Jazz”"
+  },
+  {
+   "category": "Comedy / Theatre",
+   "id": "grp-3e5a8f8430",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/select/blaelnexrpyq",
+     "cutoff": "2027-05-14T19:30:00+01:00",
+     "date": "2027-05-14",
+     "doors": "6:30 P.M.",
+     "id": "mt-27621",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/beauty-the-beast/"
+    }
+   ],
+   "summary": "Comedy / Theatre at the Marine Theatre, Lyme Regis.",
+   "title": "Beauty & The Beast"
+  },
+  {
+   "category": "Comedy / Theatre",
+   "id": "grp-f6d3206fc7",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-xdzkapy",
+     "cutoff": "2027-05-20T19:30:00+01:00",
+     "date": "2027-05-20",
+     "doors": "6:30 P.M.",
+     "id": "mt-28149",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/kenneth-williams-a-celebration/"
+    }
+   ],
+   "summary": "Comedy / Theatre at the Marine Theatre, Lyme Regis.",
+   "title": "Kenneth Williams: A Celebration"
+  },
+  {
+   "category": "Comedy",
+   "id": "grp-96a31c2e72",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-mjzmgnz",
+     "cutoff": "2027-05-22T20:00:00+01:00",
+     "date": "2027-05-22",
+     "doors": "7:00 P.M.",
+     "id": "mt-28256",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/lyme-regis-comedy-club-41/"
+    }
+   ],
+   "summary": "Comedy at the Marine Theatre, Lyme Regis.",
+   "title": "Lyme Regis Comedy Club"
+  },
+  {
+   "category": "Comedy",
+   "id": "grp-e58ccf4641",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.co.uk/booking/t-kdralrk",
+     "cutoff": "2027-05-29T20:00:00+01:00",
+     "date": "2027-05-29",
+     "doors": "7:00 P.M.",
+     "id": "mt-26127",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/dom-joly-trigger-happy-tv-the-25th-anniversary-tour/"
+    }
+   ],
+   "summary": "Comedy at the Marine Theatre, Lyme Regis.",
+   "title": "Dom Joly – Trigger Happy TV, the 25th Anniversary Tour"
+  },
+  {
+   "category": "Music",
+   "id": "grp-8aef56b3f0",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-qmzedej",
+     "cutoff": "2027-06-06T19:30:00+01:00",
+     "date": "2027-06-06",
+     "doors": "6:30 P.M.",
+     "id": "mt-27795",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/belinda-ohooley/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Belinda O’Hooley"
+  },
+  {
+   "category": "Music / Talk",
+   "id": "grp-c43f3f824e",
+   "performances": [
+    {
+     "booking_label": null,
+     "booking_url": null,
+     "cutoff": "2027-06-10T20:00:00+01:00",
+     "date": "2027-06-10",
+     "doors": "7:00 P.M.",
+     "id": "mt-26317",
+     "status": "cancelled",
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/in-a-big-country-an-evening-with-big-country-founder-bruce-watson/"
+    }
+   ],
+   "summary": "Music / Talk at the Marine Theatre, Lyme Regis.",
+   "title": "In A Big Country, an evening with Big Country founder Bruce Watson"
+  },
+  {
+   "category": "Music",
+   "id": "grp-ec76cd4d03",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-ejzroyn",
+     "cutoff": "2027-09-04T20:00:00+01:00",
+     "date": "2027-09-04",
+     "doors": "7:00 P.M.",
+     "id": "mt-28107",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/the-sounds-of-simon/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "The Sounds of Simon"
+  },
+  {
+   "category": "Music",
+   "id": "grp-4d353b6866",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-yzpagnr",
+     "cutoff": "2027-09-25T20:00:00+01:00",
+     "date": "2027-09-25",
+     "doors": "7:00 P.M.",
+     "id": "mt-27924",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/explosive-light-orchestra/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Explosive Light Orchestra"
+  },
+  {
+   "category": "Comedy",
+   "id": "grp-04fcd3701c",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-oezknkq",
+     "cutoff": "2027-10-02T20:00:00+01:00",
+     "date": "2027-10-02",
+     "doors": "7:00 P.M.",
+     "id": "mt-28212",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/emmanuel-sonubi-now-what/"
+    }
+   ],
+   "summary": "Comedy at the Marine Theatre, Lyme Regis.",
+   "title": "Emmanuel Sonubi: Now What?"
+  },
+  {
+   "category": "Music",
+   "id": "grp-18369759f4",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-oemgayp",
+     "cutoff": "2027-10-23T20:00:00+01:00",
+     "date": "2027-10-23",
+     "doors": "7:00 P.M.",
+     "id": "mt-27601",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/albert-lee-2/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Albert Lee"
+  },
+  {
+   "category": "Music / Talk",
+   "id": "grp-85f9c04ed0",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-yzezyeo",
+     "cutoff": "2027-11-05T20:00:00+00:00",
+     "date": "2027-11-05",
+     "doors": "7:00 P.M.",
+     "id": "mt-27175",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/an-evening-with-toyah-songs-and-stories/"
+    }
+   ],
+   "summary": "Music / Talk at the Marine Theatre, Lyme Regis.",
+   "title": "An Evening with Toyah: Songs and Stories"
+  },
+  {
+   "category": "Comedy",
+   "id": "grp-f7f1cae074",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-mjzvmmm",
+     "cutoff": "2027-11-11T19:30:00+00:00",
+     "date": "2027-11-11",
+     "doors": "6:30 P.M.",
+     "id": "mt-28123",
+     "status": null,
+     "time": "19:30",
+     "url": "https://www.marinetheatre.com/lloyd-griffith-pardon/"
+    }
+   ],
+   "summary": "Comedy at the Marine Theatre, Lyme Regis.",
+   "title": "Lloyd Griffith: Pardon?"
+  },
+  {
+   "category": "Music",
+   "id": "grp-c2970f8da1",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-mjzxede",
+     "cutoff": "2027-11-18T20:00:00+00:00",
+     "date": "2027-11-18",
+     "doors": "7:00 P.M.",
+     "id": "mt-28145",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/focus/"
+    }
+   ],
+   "summary": "Music at the Marine Theatre, Lyme Regis.",
+   "title": "Focus"
+  },
+  {
+   "category": "Comedy",
+   "id": "grp-5d73dc1e48",
+   "performances": [
+    {
+     "booking_label": "Theatre tickets",
+     "booking_url": "https://www.ticketsource.com/booking/t-oevkyqx",
+     "cutoff": "2027-11-26T20:00:00+00:00",
+     "date": "2027-11-26",
+     "doors": "7:00 P.M.",
+     "id": "mt-27828",
+     "status": null,
+     "time": "20:00",
+     "url": "https://www.marinetheatre.com/jeff-innocent-leaning-in/"
+    }
+   ],
+   "summary": "Comedy at the Marine Theatre, Lyme Regis.",
+   "title": "Jeff Innocent: Leaning In"
+  }
+ ],
+ "schema": 2,
+ "source_checked_at": "2026-12-14T13:57:43.103192+00:00",
+ "version": "20261214T145252-a300e3"
+}
