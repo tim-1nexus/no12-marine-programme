@@ -1,0 +1,8 @@
+{"_note": "Hand-maintained events that are NOT on the town listing but are already published on the existing annual page. They flow through the same review and approval as collected events. Remove an entry when it is no longer wanted.",
+ "events": [
+  {"title": "Lyme Folk Weekend", "start_date": "2027-08-27", "end_date": "2027-08-30", "venue": "Lyme Regis", "url": "https://www.lymefolk.com/",
+   "meta": "Lyme Regis \u00b7 Check the organiser for the 2027 programme, venues and tickets.", "surfaces": ["year"],
+   "summary": "Lyme Folk Weekend is listed for 27 to 30 August 2027 in Lyme Regis. The organiser publishes the programme, venues and tickets."}
+ ]}
+
+
