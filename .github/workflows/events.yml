@@ -1,0 +1,115 @@
+name: Town events
+on:
+  schedule:
+    - cron: '0 18 * * *'          # 18:00 UTC all year (19:00 UK time during BST)
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Operation
+        type: choice
+        options: [install, collect, approve, rollback, redeploy]
+        default: collect
+        required: true
+      item_id:
+        description: Proposal ID for approve; version ID for rollback
+        type: string
+        required: false
+permissions:
+  contents: read
+jobs:
+  install:
+    if: github.event_name == 'workflow_dispatch' && inputs.operation == 'install'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: marine-programme
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: unzip -o town-events-source.zip
+      - run: pip install lxml mini-racer
+      - run: PYTHONPATH=events python -W ignore::ResourceWarning -m unittest discover -s events/tests -q
+      - run: python -W ignore::ResourceWarning -m unittest -q
+      - name: Install verified source files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          find events -type d -name __pycache__ -prune -exec rm -rf {} +
+          git add events run.py
+          git diff --cached --quiet || git commit -m 'Install verified town events source and shared feed protection'
+          git push origin HEAD:main
+  collect:
+    if: github.event_name == 'schedule' || inputs.operation == 'collect'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    # Same group name as the Marine workflow: the two never push to main at the same moment.
+    concurrency:
+      group: marine-programme
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml mini-racer
+      - run: PYTHONPATH=events python -W ignore::ResourceWarning -m unittest discover -s events/tests -q
+      - run: python events/run_events.py
+        env:
+          OPERATION: collect
+          GH_TOKEN: ${{ github.token }}
+  publish:
+    if: github.event_name == 'workflow_dispatch' && inputs.operation != 'collect' && inputs.operation != 'install'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: marine-programme
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml mini-racer
+      - run: PYTHONPATH=events python -W ignore::ResourceWarning -m unittest discover -s events/tests -q
+      - run: python events/run_events.py
+        env:
+          OPERATION: ${{ inputs.operation }}
+          ITEM_ID: ${{ inputs.item_id }}
+      - name: Build refreshed static fallback blocks (optional, never blocks publishing)
+        continue-on-error: true
+        run: python events/build_pages.py --feed-url "https://tim-1nexus.github.io/no12-marine-programme/events/approved.json" --out blocks-out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: refreshed-page-blocks
+          path: blocks-out
+          if-no-files-found: ignore
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publish approved feeds
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+
