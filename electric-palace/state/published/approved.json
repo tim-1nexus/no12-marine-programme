@@ -1,0 +1,571 @@
+{
+  "approved_at": "2026-12-15T10:57:07.230367Z",
+  "events": [
+    {
+      "category": "film",
+      "end_date": "2027-01-15",
+      "id": "ep-24f92719445988",
+      "key": "a-talent-for-murder-15-106-mins|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/a-talent-for-murder-15-106-mins/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2027-01-15T19:30:00Z",
+          "date": "2027-01-15",
+          "date_source": "booking_event_id:webEventId=15/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/a-talent-for-murder-15-106-mins/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=15/01/27ATFM",
+          "time": "19:30",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2027-01-15",
+      "status": "on-sale",
+      "summary": "The film follows a mysterious young man from a New York publisher (Alden Ehrenreich) who is sent to Switzerland to persuade the renowned writer Patricia Highsmith (Helen Mirren) to write one final installment of the…",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=15/01/27ATFM",
+      "title": "A Talent for Murder (15) 106 mins"
+    },
+    {
+      "category": "film",
+      "end_date": "2027-01-16",
+      "id": "ep-0e7d5b8bc311b5",
+      "key": "behemoth-15-127-mins|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/behemoth-15-127-mins/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2027-01-16T19:30:00Z",
+          "date": "2027-01-16",
+          "date_source": "booking_event_id:webEventId=16/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/behemoth-15-127-mins/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16/01/27B",
+          "time": "19:30",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2027-01-16",
+      "status": "on-sale",
+      "summary": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that…",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16/01/27B",
+      "title": "BEHEMOTH! (15) 127 mins"
+    },
+    {
+      "category": "live",
+      "end_date": "2026-12-18",
+      "id": "ep-4d9ad69858ec70",
+      "key": "byp-newsies|live",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/byp-newsies-15-12-26/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2026-12-15T19:30:00Z",
+          "date": "2026-12-15",
+          "date_source": "booking_event_id:webEventId=15/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/byp-newsies-15-12-26/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=15/12/26N",
+          "time": "19:30",
+          "timezone": "Europe/London"
+        },
+        {
+          "cutoff_at": "2026-12-16T19:30:00Z",
+          "date": "2026-12-16",
+          "date_source": "booking_event_id:webEventId=16/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/byp-newsies-16-12-26/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16/12/26N",
+          "time": "19:30",
+          "timezone": "Europe/London"
+        },
+        {
+          "cutoff_at": "2026-12-17T19:30:00Z",
+          "date": "2026-12-17",
+          "date_source": "booking_event_id:webEventId=17/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/byp-newsies-17-12-26/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=17/12/26N",
+          "time": "19:30",
+          "timezone": "Europe/London"
+        },
+        {
+          "cutoff_at": "2026-12-18T19:30:00Z",
+          "date": "2026-12-18",
+          "date_source": "booking_event_id:webEventId=18/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/byp-newsies-18-12-26/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=18/12/26N",
+          "time": "19:30",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2026-12-15",
+      "status": "on-sale",
+      "summary": "*This performance contains haze, smoke and strobe effect lighting.*",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=15/12/26N",
+      "title": "BYP: Newsies"
+    },
+    {
+      "category": "film",
+      "end_date": "2026-12-19",
+      "id": "ep-d6179d7c6f5adc",
+      "key": "ebenezer-12a-120-mins|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/ebenezer-12a-120-mins/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2026-12-19T15:00:00Z",
+          "date": "2026-12-19",
+          "date_source": "booking_event_id:webEventId=19/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/ebenezer-12a-120-mins/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=19/12/26E",
+          "time": "15:00",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2026-12-19",
+      "status": "on-sale",
+      "summary": "This December, Johnny Depp is Ebenezer Scrooge. The name you know, the story you don’t. From Ti West, EBENEZER also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry…",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=19/12/26E",
+      "title": "Ebenezer (12A) 120 mins"
+    },
+    {
+      "category": "film",
+      "end_date": "2027-01-08",
+      "id": "ep-ba1afefb7ee094",
+      "key": "focker-in-law-12a-106-mins|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/focker-in-law-12a-106-mins/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2027-01-08T19:30:00Z",
+          "date": "2027-01-08",
+          "date_source": "booking_event_id:webEventId=08/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/focker-in-law-12a-106-mins/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=08/01/27FIL",
+          "time": "19:30",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2027-01-08",
+      "status": "on-sale",
+      "summary": "This November, comedy icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Niro reunite, joined by Grammy winner and Oscar® nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster…",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=08/01/27FIL",
+      "title": "Focker-In-Law (12A) 106 mins"
+    },
+    {
+      "category": "film",
+      "end_date": "2026-12-23",
+      "id": "ep-9661b708f049d0",
+      "key": "free-film-its-a-wonderful-life-u-1946-130-mins|film",
+      "link_kind": null,
+      "official_url": "https://www.electricpalace.org.uk/events/event/free-film-its-a-wonderful-life-u-1946-130-mins/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2026-12-23T14:00:00Z",
+          "date": "2026-12-23",
+          "date_source": "booking_event_id:webEventId=23/12/26",
+          "link_kind": null,
+          "official_url": "https://www.electricpalace.org.uk/events/event/free-film-its-a-wonderful-life-u-1946-130-mins/",
+          "sold_out": true,
+          "status": "sold_out",
+          "ticket_url": null,
+          "time": "14:00",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2026-12-23",
+      "status": "sold_out",
+      "summary": "*We kindly ask ticket holders to bring along a item (non-perishable foodstuffs and toiletries) to support the Bridport Food Bank, where there will be a collection point here that afternoon.*",
+      "ticket_url": null,
+      "title": "FREE FILM -Its A Wonderful Life (U) (1946) 130 mins"
+    },
+    {
+      "category": "film",
+      "end_date": "2027-01-16",
+      "id": "ep-a1eeaf19f53471",
+      "key": "hexed-pg-109-mins|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/hexed-pg-tbc-109-mins/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2027-01-16T14:00:00Z",
+          "date": "2027-01-16",
+          "date_source": "booking_event_id:webEventId=16/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/hexed-pg-tbc-109-mins/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16/01/27H",
+          "time": "14:00",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2027-01-16",
+      "status": "on-sale",
+      "summary": "In DISNEY’S HEXED, an impulsive and unconventional teenage girl named Billie Doe (voiced by Hailee Steinfeld) discovers secret magical abilities which, once unleashed, hurtle her out of suburbia and into a…",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16/01/27H",
+      "title": "Hexed (PG) 109 mins"
+    },
+    {
+      "category": "film",
+      "end_date": "2027-01-06",
+      "id": "ep-8f7be01060d52a",
+      "key": "onwards-sideways-15-115-mins|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/onwards-sideways-15-115-mins/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2027-01-06T19:30:00Z",
+          "date": "2027-01-06",
+          "date_source": "booking_event_id:webEventId=06/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/onwards-sideways-15-115-mins/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=06/01/27OS",
+          "time": "19:30",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2027-01-06",
+      "status": "on-sale",
+      "summary": "Tony Evans is deputy head of a primary school. Emma Dretzin is a musician and composer, and single mother of two daughters.",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=06/01/27OS",
+      "title": "Onwards & Sideways (15) 115 mins"
+    },
+    {
+      "category": "film",
+      "end_date": "2027-01-14",
+      "id": "ep-7ff66ad34cf9c9",
+      "key": "prima-facie-15-109-mins|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/prima-facie-15-109-mins/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2027-01-07T19:30:00Z",
+          "date": "2027-01-07",
+          "date_source": "booking_event_id:webEventId=07/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/prima-facie-15-109-mins/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=07/01/27PF",
+          "time": "19:30",
+          "timezone": "Europe/London"
+        },
+        {
+          "cutoff_at": "2027-01-14T14:00:00Z",
+          "date": "2027-01-14",
+          "date_source": "booking_event_id:webEventId=14/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/prima-facie-15-109-mins-matinee/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=14/01/27PFM",
+          "time": "14:00",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2027-01-07",
+      "status": "on-sale",
+      "summary": "Audience Advice: this film contains themes and scenes of sexual assault.",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=07/01/27PF",
+      "title": "Prima Facie (15) 109 mins"
+    },
+    {
+      "category": "film",
+      "end_date": "2026-12-22",
+      "id": "ep-bd76e179fe3dd2",
+      "key": "rb-o-the-nutcracker-12-tbc-140-mins|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/rbo-the-nutcracker-12-tbc-140-mins/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2026-12-22T14:00:00Z",
+          "date": "2026-12-22",
+          "date_source": "booking_event_id:webEventId=22/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/rbo-the-nutcracker-12-tbc-140-mins/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=22/12/26TN",
+          "time": "14:00",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2026-12-22",
+      "status": "on-sale",
+      "summary": "At a cosy Christmas party, young Clara meets the mysterious magician Drosselmeyer, who gives her a nutcracker doll. When the guests have departed and the house is asleep, Clara sneaks downstairs in search of the…",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=22/12/26TN",
+      "title": "RB&O The Nutcracker (12 TBC) 140 mins"
+    },
+    {
+      "category": "live",
+      "end_date": "2026-12-21",
+      "id": "ep-109a0ff8e0d5ef",
+      "key": "santa-live|live",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/santa-live-20-12-26-1pm/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2026-12-20T13:00:00Z",
+          "date": "2026-12-20",
+          "date_source": "booking_event_id:webEventId=20/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/santa-live-20-12-26-1pm/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=20/12/26SL",
+          "time": "13:00",
+          "timezone": "Europe/London"
+        },
+        {
+          "cutoff_at": "2026-12-20T16:00:00Z",
+          "date": "2026-12-20",
+          "date_source": "booking_event_id:webEventId=20/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/santa-live-20-12-26-4pm/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=20/12/26SL4",
+          "time": "16:00",
+          "timezone": "Europe/London"
+        },
+        {
+          "cutoff_at": "2026-12-20T18:30:00Z",
+          "date": "2026-12-20",
+          "date_source": "booking_event_id:webEventId=20/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/santa-live-20-12-26-630pm/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=20/12/26SL630",
+          "time": "18:30",
+          "timezone": "Europe/London"
+        },
+        {
+          "cutoff_at": "2026-12-21T11:00:00Z",
+          "date": "2026-12-21",
+          "date_source": "booking_event_id:webEventId=21/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/santa-live-21-12-26-11am/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=21/12/26SL11",
+          "time": "11:00",
+          "timezone": "Europe/London"
+        },
+        {
+          "cutoff_at": "2026-12-21T14:00:00Z",
+          "date": "2026-12-21",
+          "date_source": "booking_event_id:webEventId=21/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/santa-live-21-12-26-2pm/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=21/12/26SL2",
+          "time": "14:00",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2026-12-20",
+      "status": "on-sale",
+      "summary": "Santa Live! is Coming to Town!",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=20/12/26SL",
+      "title": "Santa Live!"
+    },
+    {
+      "category": "film",
+      "end_date": "2026-12-19",
+      "id": "ep-1913e06ae24466",
+      "key": "screening-andrew-lloyd-webber-s-starlight-express-live-on-stage-pg|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/screening-andrew-lloyd-webbers-starlight-express-live-on-stage-pg/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2026-12-19T19:00:00Z",
+          "date": "2026-12-19",
+          "date_source": "booking_event_id:webEventId=19/12/26",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/screening-andrew-lloyd-webbers-starlight-express-live-on-stage-pg/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=19/12/26SE",
+          "time": "19:00",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2026-12-19",
+      "status": "on-sale",
+      "summary": "Filmed live at the specially designed Starlight Auditorium at Troubadour Wembley Park Theatre, ANDREW LLOYD WEBBER’S STARLIGHT EXPRESS – LIVE ON STAGE will immerse audiences in a world of speed, song and storytelling…",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=19/12/26SE",
+      "title": "Screening: Andrew Lloyd Webber’s Starlight Express – Live On Stage (PG)"
+    },
+    {
+      "category": "film",
+      "end_date": "2027-01-14",
+      "id": "ep-a6787ac336b546",
+      "key": "screening-ntl-hay-fever-pg-126-mins|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/screening-ntl-hay-fever-12a-tbc-160-mins-tbc/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2027-01-14T19:00:00Z",
+          "date": "2027-01-14",
+          "date_source": "booking_event_id:webEventId=14/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/screening-ntl-hay-fever-12a-tbc-160-mins-tbc/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=14/01/27HF",
+          "time": "19:00",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2027-01-14",
+      "status": "on-sale",
+      "summary": "*This production includes flashing lights, which may impact customers with photosensitive epilepsy.*",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=14/01/27HF",
+      "title": "Screening: NTL – Hay Fever (PG) (126 mins)"
+    },
+    {
+      "category": "live",
+      "end_date": "2027-01-09",
+      "id": "ep-905bdbaa073154",
+      "key": "the-smyths-billy-blagg|live",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/the-smyths-support/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2027-01-09T20:00:00Z",
+          "date": "2027-01-09",
+          "date_source": "booking_event_id:webEventId=09/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/the-smyths-support/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09/01/27TS",
+          "time": "20:00",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2027-01-09",
+      "status": "on-sale",
+      "summary": "Forty years ago, The Smiths released The Queen Is Dead, an album that would come to define a generation. A ferocious blend of jangling guitars, mordant wit, and lyrical vulnerability, the 1986 record became a…",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09/01/27TS",
+      "title": "The Smyths + Billy Blagg"
+    },
+    {
+      "category": "film",
+      "end_date": "2027-01-05",
+      "id": "ep-745ff2718ed3fe",
+      "key": "wicker-15-105-mins|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/wicker-15-105-mins-matinee/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2027-01-02T14:00:00Z",
+          "date": "2027-01-02",
+          "date_source": "booking_event_id:webEventId=02/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/wicker-15-105-mins-matinee/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02/01/27WM",
+          "time": "14:00",
+          "timezone": "Europe/London"
+        },
+        {
+          "cutoff_at": "2027-01-05T19:30:00Z",
+          "date": "2027-01-05",
+          "date_source": "booking_event_id:webEventId=05/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/wicker-15-105-mins-2/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=05/01/27W",
+          "time": "19:30",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2027-01-02",
+      "status": "on-sale",
+      "summary": "Starring Olivia Colman, Alexander Skarsgård, Peter Dinklage, Elizabeth Debicki, Richard E. Grant and Ella Bruccoleri.",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02/01/27WM",
+      "title": "Wicker (15) 105 mins"
+    },
+    {
+      "category": "film",
+      "end_date": "2027-01-02",
+      "id": "ep-71d90b6706ee2b",
+      "key": "wild-horse-nine-15-117-mins|film",
+      "link_kind": "official-event-booking",
+      "official_url": "https://www.electricpalace.org.uk/events/event/wild-horse-nine-15-tbc-117-mins/",
+      "origin": "https://www.electricpalace.org.uk/whats-on/",
+      "performances": [
+        {
+          "cutoff_at": "2027-01-02T19:30:00Z",
+          "date": "2027-01-02",
+          "date_source": "booking_event_id:webEventId=02/01/27",
+          "link_kind": "official-event-booking",
+          "official_url": "https://www.electricpalace.org.uk/events/event/wild-horse-nine-15-tbc-117-mins/",
+          "sold_out": false,
+          "status": "on-sale",
+          "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02/01/27WHN",
+          "time": "19:30",
+          "timezone": "Europe/London"
+        }
+      ],
+      "start_date": "2027-01-02",
+      "status": "on-sale",
+      "summary": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island’s iconic statues, and as the longtime partners wrestle with…",
+      "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02/01/27WHN",
+      "title": "Wild Horse Nine (15) 117 mins"
+    }
+  ],
+  "feed": "no12-electric-palace",
+  "generated_at": "2026-12-15T10:53:17.127426Z",
+  "schema": 1,
+  "source_checked_at": "2026-12-15T10:53:17.127426Z",
+  "version": "20261215T105707-59be5c",
+  "window": {
+    "end_date": "2028-01-19",
+    "start_date": "2026-12-15",
+    "timezone": "Europe/London"
+  }
+}
