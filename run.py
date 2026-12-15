@@ -64,6 +64,7 @@ def stage(store):
     (site/'index.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex"><title>No.12 approved programme feed</title><p>Approved Marine Theatre listings for <a href="https://stayatno12.co.uk/marine-theatre-lyme-regis">Stay at No.12</a>.</p></html>')
     sys.path.insert(0,str(Path(__file__).resolve().parent/'events')); import site_assemble
     site_assemble.add_events(site)   # raises, so nothing is published, if an established town events feed cannot be included
+    site_assemble.add_electric_palace(site)  # same fail-closed guard for the separate venue feed
     summary('Approved version for deployment: `'+vid+'`')
 
 def main():

@@ -52,14 +52,42 @@ def add_events(site="site", events_state="events/state"):
     if events is None: return False
     d = Path(site) / "events"; d.mkdir(parents=True, exist_ok=True); (d / "approved.json").write_bytes(events); return True
 
-def assemble(site="site", marine_state="state", events_state="events/state"):
-    marine = marine_feed_bytes(marine_state); events = events_feed_bytes(events_state)
+def electric_palace_established(state="electric-palace/state"):
+    """Once any Electric Palace version exists, it must be included in all later Pages deployments."""
+    st = Path(state)
+    current = st / "current.json"
+    if current.exists():
+        try: version = json.loads(current.read_text()).get("version")
+        except Exception: return True
+        if version: return True
+    return (st / "published" / "approved.json").exists() or any(st.glob("versions/*/approved.json"))
+
+def electric_palace_feed_bytes(state="electric-palace/state"):
+    if not electric_palace_established(state): return None
+    pub = Path(state) / "published" / "approved.json"
+    if not pub.exists(): raise RuntimeError("Electric Palace feed is established but its published file is missing: refusing to deploy")
+    b = pub.read_bytes(); cur = _current_bytes(state)
+    if cur is None or cur != b: raise RuntimeError("Electric Palace published feed differs from its approved version: refusing to deploy")
+    try: d = json.loads(b)
+    except ValueError: raise RuntimeError("Electric Palace feed is not valid JSON: refusing to deploy")
+    if d.get("schema") != 1 or d.get("feed") != "no12-electric-palace": raise RuntimeError("Electric Palace feed has an unexpected schema: refusing to deploy")
+    return b
+
+def add_electric_palace(site="site", state="electric-palace/state"):
+    """Add the approved Electric Palace feed without changing existing feeds or the index."""
+    electric = electric_palace_feed_bytes(state)
+    if electric is None: return False
+    d = Path(site) / "electric-palace"; d.mkdir(parents=True, exist_ok=True); (d / "approved.json").write_bytes(electric); return True
+
+def assemble(site="site", marine_state="state", events_state="events/state", electric_state="electric-palace/state"):
+    marine = marine_feed_bytes(marine_state); events = events_feed_bytes(events_state); electric = electric_palace_feed_bytes(electric_state)
     s = Path(site)
     if s.exists(): shutil.rmtree(s)
     s.mkdir(parents=True); (s / "approved.json").write_bytes(marine)
     if events is not None: (s / "events").mkdir(); (s / "events" / "approved.json").write_bytes(events)
+    if electric is not None: (s / "electric-palace").mkdir(); (s / "electric-palace" / "approved.json").write_bytes(electric)
     (s / ".nojekyll").write_text(""); (s / "index.html").write_text(INDEX)
-    return {"marine_sha": __import__("hashlib").sha256(marine).hexdigest(), "events": events is not None}
+    return {"marine_sha": __import__("hashlib").sha256(marine).hexdigest(), "events": events is not None, "electric_palace": electric is not None}
 
 if __name__ == "__main__":
     print(json.dumps(assemble()))
