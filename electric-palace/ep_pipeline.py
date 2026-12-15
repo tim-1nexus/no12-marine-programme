@@ -14,7 +14,7 @@ import time
 import urllib.error
 import urllib.request
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit, urlencode
 from zoneinfo import ZoneInfo
 from lxml import html as LH
 
@@ -82,6 +82,20 @@ class Source:
             self.last = time.monotonic()
             if res.status >= 400: raise RuntimeError(f"source page returned {res.status}")
             return res.read().decode("utf-8", "replace")
+
+    def listing_batch(self, url: str, page: int) -> dict:
+        if not https_source(url) or urlsplit(url).path != "/wp-admin/admin-ajax.php":
+            raise ValueError("Unexpected programme endpoint")
+        wait = self.delay - (time.monotonic() - self.last)
+        if wait > 0: time.sleep(wait)
+        data = urlencode({"action": "ep_event_listing", "category": "", "date": "", "page": page}).encode()
+        req = urllib.request.Request(url, data=data, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as res:
+                if not https_source(res.geturl()): raise ValueError("Unexpected programme redirect")
+                return json.load(res)
+        finally:
+            self.last = time.monotonic()
 
     def verify_ticket(self, url: str) -> bool:
         """Only accept the venue's event-specific booking route; verify it responds."""
@@ -318,11 +332,55 @@ def parse_listing(page: str, now: dt.datetime) -> list[dict]:
     return sorted(unique.values(), key=lambda r: (r["date"] or "9999-99-99", r["time"], r["title"].lower(), r["official_url"]))
 
 
+def collect_listing(source, now):
+    page = source.get(LISTING_URL)
+    doc = LH.fromstring(page)
+    roots = doc.xpath('//*[@id="event-browser"]')
+    if not roots:
+        # Retain support for the original complete, unpaginated markup.
+        if "data-ajax-url" in page or "data-pages" in page:
+            raise ValueError("Unrecognised paginated programme")
+        return parse_listing(page, now)
+    root = roots[0]
+    endpoint = urljoin(LISTING_URL, root.get("data-ajax-url", ""))
+    if not https_source(endpoint) or urlsplit(endpoint).path != "/wp-admin/admin-ajax.php":
+        raise ValueError("Missing or invalid programme endpoint")
+    total = None
+    cards = []
+    seen = set()
+    for number in range(1, 101):
+        response = source.listing_batch(endpoint, number)
+        data = response.get("data") if isinstance(response, dict) else None
+        if (not isinstance(data, dict) or response.get("success") is not True
+                or type(data.get("page")) is not int or data["page"] != number
+                or type(data.get("total")) is not int or not 0 <= data["total"] <= 500
+                or type(data.get("has_more")) is not bool or not isinstance(data.get("html"), str)
+                or data.get("category") != "" or data.get("date") != ""):
+            raise ValueError("Invalid programme batch")
+        if total is None: total = data["total"]
+        if total != data["total"]: raise ValueError("Programme changed during collection; retry required")
+        fragment = '<div class="row list-wrapper">' + data["html"] + '</div>'
+        raw = LH.fromstring(fragment).xpath('//div[contains(concat(" ",normalize-space(@class)," ")," item ")]')
+        batch = parse_listing(fragment, now)
+        if len(batch) != len(raw): raise ValueError("Unparsed or duplicate programme cards")
+        for card in batch:
+            key = (card["official_url"], card["date"] or card["date_text"], card["time"])
+            if key in seen: raise ValueError("Repeated programme batch or performance")
+            seen.add(key)
+            cards.append(card)
+        if len(cards) > total: raise ValueError("Programme count exceeds source total")
+        if not data["has_more"]:
+            if len(cards) != total: raise ValueError("Incomplete programme collection")
+            return cards
+        if not batch or len(cards) >= total: raise ValueError("Inconsistent programme pagination")
+    raise ValueError("Programme pagination ceiling reached")
+
+
 def collect(now: dt.datetime, source=None, date_overrides: dict | None = None) -> tuple[dict, dict]:
     if now.tzinfo is None: raise ValueError("now must be timezone-aware")
     source = source or Source()
     date_overrides = date_overrides or {}
-    cards = parse_listing(source.get(LISTING_URL), now)
+    cards = collect_listing(source, now)
     if len(cards) > 500: raise ValueError("listing size exceeds safe ceiling")
     today = now.astimezone(LON).date()
     last_day = today + dt.timedelta(days=WINDOW_DAYS)
