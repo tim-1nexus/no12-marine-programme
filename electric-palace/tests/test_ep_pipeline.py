@@ -25,6 +25,12 @@ class FixtureSource:
             return self.listing
         if url not in self.pages: raise OSError("no captured detail fixture")
         return self.pages[url]
+    def listing_batch(self,url,page):
+        # Captured first-page fixture is a deliberately bounded test programme.
+        doc=P.LH.fromstring(self.listing)
+        cards=doc.xpath('//div[contains(concat(" ",normalize-space(@class)," ")," item ")]')
+        return {"success":True,"data":{"page":page,"total":len(cards),"has_more":False,
+                "category":"","date":"","html":"".join(P.LH.tostring(c,encoding="unicode") for c in cards)}}
     def verify_ticket(self,url): return url in self.links.values()
 
 
