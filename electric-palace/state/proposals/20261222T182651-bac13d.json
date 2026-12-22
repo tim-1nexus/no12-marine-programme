@@ -1,0 +1,2248 @@
+{
+  "base_version": "20261215T214418-be5d6f",
+  "created_at": "2026-12-22T18:26:51.798487+00:00",
+  "facts": {
+    "changes": [
+      "New upcoming event: Children of Blood and Bone (12A) 147 mins (2027-02-27).",
+      "New upcoming event: Foyer Sessions: Adam Sweet (2027-03-23).",
+      "New upcoming event: Foyer Sessions: Marvin Muoneke (2027-03-30).",
+      "New upcoming event: Ink (15) 116 mins (2027-02-12).",
+      "New upcoming event: Paper Tiger (15) 114 mins (2027-02-13).",
+      "New upcoming event: RB&O Così Fan Tutte (12 TBC) 210 mins (2027-02-23).",
+      "New upcoming event: Werwulf (15) 120 mins (2027-02-11).",
+      "A Band Called Malice: event ticket link changed.",
+      "A Band Called Malice performance (2027-07-17): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=17/07/27ABCM to https://www.electricpalace.org.uk/book/?webEventId=17%2F07%2F27ABCM.",
+      "A Talent for Murder (15) 106 mins: event ticket link changed.",
+      "A Talent for Murder (15) 106 mins performance (2027-01-15): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=15/01/27ATFM to https://www.electricpalace.org.uk/book/?webEventId=15%2F01%2F27ATFM.",
+      "ABBA GOLD: event ticket link changed.",
+      "ABBA GOLD performance (2027-05-29): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=29/05/27AG to https://www.electricpalace.org.uk/book/?webEventId=29%2F05%2F27AG.",
+      "Albert Lee: event ticket link changed.",
+      "Albert Lee performance (2027-05-15): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=15/05/27AL to https://www.electricpalace.org.uk/book/?webEventId=15%2F05%2F27AL.",
+      "An Audience with Sir Tony Robinson: event ticket link changed.",
+      "An Audience with Sir Tony Robinson performance (2027-06-12): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=12/06/27TB to https://www.electricpalace.org.uk/book/?webEventId=12%2F06%2F27TB.",
+      "An Intimate Evening With Paul Young: event ticket link changed.",
+      "An Intimate Evening With Paul Young performance (2027-06-06): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=06/06/27PY to https://www.electricpalace.org.uk/book/?webEventId=06%2F06%2F27PY.",
+      "BEHEMOTH! (15) 127 mins: event ticket link changed.",
+      "BEHEMOTH! (15) 127 mins performance (2027-01-16): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=16/01/27B to https://www.electricpalace.org.uk/book/?webEventId=16%2F01%2F27B.",
+      "BPP: Frosted: event ticket link changed.",
+      "BPP: Frosted performance (2027-02-04): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=04/02/27F to https://www.electricpalace.org.uk/book/?webEventId=04%2F02%2F27F.",
+      "BPP: Frosted performance (2027-02-06): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=06/02/27M to https://www.electricpalace.org.uk/book/?webEventId=06%2F02%2F27M.",
+      "BPP: Frosted performance (2027-02-05): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=05/02/27F to https://www.electricpalace.org.uk/book/?webEventId=05%2F02%2F27F.",
+      "BPP: Frosted performance (2027-02-06): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=06/02/27FF to https://www.electricpalace.org.uk/book/?webEventId=06%2F02%2F27FF.",
+      "BPP: Frosted performance (2027-02-03): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=03/02/27F to https://www.electricpalace.org.uk/book/?webEventId=03%2F02%2F27F.",
+      "New upcoming performance for BPP: Frosted: 2027-02-04 13:30.",
+      "Celine: My Heart Will Go On: event ticket link changed.",
+      "Celine: My Heart Will Go On performance (2027-06-26): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=26/06/27C to https://www.electricpalace.org.uk/book/?webEventId=26%2F06%2F27C.",
+      "China Crisis: event ticket link changed.",
+      "China Crisis performance (2027-03-27): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=27/03/27CC to https://www.electricpalace.org.uk/book/?webEventId=27%2F03%2F27CC.",
+      "Count Arthur Strong – And It’s Goodnight From Me!: event ticket link changed.",
+      "Count Arthur Strong – And It’s Goodnight From Me! performance (2027-10-14): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=14/10/27CAS to https://www.electricpalace.org.uk/book/?webEventId=14%2F10%2F27CAS.",
+      "Del Amitri – 45 Years Of Modest Failure: event ticket link changed.",
+      "Del Amitri – 45 Years Of Modest Failure performance (2027-06-17): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=17/06/27DA to https://www.electricpalace.org.uk/book/?webEventId=17%2F06%2F27DA.",
+      "Dune: Part Three (12A) 150 mins: event ticket link changed.",
+      "Dune: Part Three (12A) 150 mins performance (2027-01-23): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=23/01/27DP to https://www.electricpalace.org.uk/book/?webEventId=23%2F01%2F27DP.",
+      "ELO Again: event ticket link changed.",
+      "ELO Again performance (2027-03-13): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=13/03/27EA to https://www.electricpalace.org.uk/book/?webEventId=13%2F03%2F27EA.",
+      "EP Backstage Tours: event ticket link changed.",
+      "EP Backstage Tours performance (2027-02-20): date changed from 2027-03-20 to 2027-02-20; ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=20/03/27BST to https://www.electricpalace.org.uk/book/?webEventId=20%2F03%2F27BST.",
+      "Focker-In-Law (12A) 106 mins: event ticket link changed.",
+      "Focker-In-Law (12A) 106 mins performance (2027-01-08): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=08/01/27FIL to https://www.electricpalace.org.uk/book/?webEventId=08%2F01%2F27FIL.",
+      "Foyer Sessions: Joanna Cooke: event ticket link changed.",
+      "Foyer Sessions: Joanna Cooke performance (2027-02-09): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=09/02/27JC to https://www.electricpalace.org.uk/book/?webEventId=09%2F02%2F27JC.",
+      "Foyer Sessions: Leigh Coleman: event ticket link changed.",
+      "Foyer Sessions: Leigh Coleman: summary changed.",
+      "Foyer Sessions: Leigh Coleman performance (2027-03-09): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=09/03/27LC to https://www.electricpalace.org.uk/book/?webEventId=09%2F03%2F27LC.",
+      "Foyer Sessions: Rhoda Dakar DJ Set + DJ SANTA: event ticket link changed.",
+      "Foyer Sessions: Rhoda Dakar DJ Set + DJ SANTA performance (2027-03-20): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=20/03/27RD to https://www.electricpalace.org.uk/book/?webEventId=20%2F03%2F27RD.",
+      "Francis Rossi ‘Songbook: Quo – Past, Present, Future’: event ticket link changed.",
+      "Francis Rossi ‘Songbook: Quo – Past, Present, Future’ performance (2027-03-18): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=18/06/27FR to https://www.electricpalace.org.uk/book/?webEventId=18%2F06%2F27FR.",
+      "Hats Off to Harlem: event ticket link changed.",
+      "Hats Off to Harlem performance (2027-03-20): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=20/03/27HOTH to https://www.electricpalace.org.uk/book/?webEventId=20%2F03%2F27HOTH.",
+      "Hexed (PG) 109 mins: event ticket link changed.",
+      "Hexed (PG) 109 mins performance (2027-01-16): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=16/01/27H to https://www.electricpalace.org.uk/book/?webEventId=16%2F01%2F27H.",
+      "Hothouse Flowers: event ticket link changed.",
+      "Hothouse Flowers performance (2027-05-26): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=26/05/27HHF to https://www.electricpalace.org.uk/book/?webEventId=26%2F05%2F27HHF.",
+      "John Kearns Tilting at Windmills: event ticket link changed.",
+      "John Kearns Tilting at Windmills performance (2027-05-13): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=13/05/27JK to https://www.electricpalace.org.uk/book/?webEventId=13%2F05%2F27JK.",
+      "John Lydon: event ticket link changed.",
+      "John Lydon performance (2027-04-22): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=22/04/27JL to https://www.electricpalace.org.uk/book/?webEventId=22%2F04%2F27JL.",
+      "Johnny Hates Jazz: event ticket link changed.",
+      "Johnny Hates Jazz performance (2027-06-04): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=04/06/27JHJ to https://www.electricpalace.org.uk/book/?webEventId=04%2F06%2F27JHJ.",
+      "Joni Mitchell’s Blue: An Evening in Laurel Canyon: event ticket link changed.",
+      "Joni Mitchell’s Blue: An Evening in Laurel Canyon performance (2027-04-09): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=09/04/27JM to https://www.electricpalace.org.uk/book/?webEventId=09%2F04%2F27JM.",
+      "King King Acoustic + Katie and The Bad Sign: event ticket link changed.",
+      "King King Acoustic + Katie and The Bad Sign performance (2027-03-07): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=07/03/27KKA to https://www.electricpalace.org.uk/book/?webEventId=07%2F03%2F27KKA.",
+      "Lumos presents: A Hans Zimmer & John Williams Candlelight Experience: event ticket link changed.",
+      "Lumos presents: A Hans Zimmer & John Williams Candlelight Experience performance (2027-03-26): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=26/03/27L to https://www.electricpalace.org.uk/book/?webEventId=26%2F03%2F27L.",
+      "Mark Smith: Hearts of Oak: event ticket link changed.",
+      "Mark Smith: Hearts of Oak performance (2027-03-16): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=16/03/27MS to https://www.electricpalace.org.uk/book/?webEventId=16%2F03%2F27MS.",
+      "Martha Tilston + Support: event ticket link changed.",
+      "Martha Tilston + Support performance (2027-04-16): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=16/04/27MT to https://www.electricpalace.org.uk/book/?webEventId=16%2F04%2F27MT.",
+      "Martin Kemp’s Back to the 80’s Party: event ticket link changed.",
+      "Martin Kemp’s Back to the 80’s Party performance (2027-04-10): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=10/04/27MK to https://www.electricpalace.org.uk/book/?webEventId=10%2F04%2F27MK.",
+      "Mike Wozniak: The Bench: event ticket link changed.",
+      "Mike Wozniak: The Bench performance (2027-02-26): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=26/02/27MW to https://www.electricpalace.org.uk/book/?webEventId=26%2F02%2F27MW.",
+      "NTL: The Motive and the Cue (Encore) (15) 180 mins TBC: event ticket link changed.",
+      "NTL: The Motive and the Cue (Encore) (15) 180 mins TBC performance (2027-02-18): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=18/02/27MATC to https://www.electricpalace.org.uk/book/?webEventId=18%2F02%2F27MATC.",
+      "NTL: Who’s Afraid of Virginia Woolf? (15 TBC) 220 mins: event ticket link changed.",
+      "NTL: Who’s Afraid of Virginia Woolf? (15 TBC) 220 mins performance (2027-03-25): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=25/03/27VW to https://www.electricpalace.org.uk/book/?webEventId=25%2F03%2F27VW.",
+      "Onwards & Sideways (15) 115 mins: event ticket link changed.",
+      "Onwards & Sideways (15) 115 mins performance (2027-01-06): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=06/01/27OS to https://www.electricpalace.org.uk/book/?webEventId=06%2F01%2F27OS.",
+      "Paul Lamb & The King Snakes: event ticket link changed.",
+      "Paul Lamb & The King Snakes performance (2027-04-08): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=08/04/27PL to https://www.electricpalace.org.uk/book/?webEventId=08%2F04%2F27PL.",
+      "Prima Facie (15) 109 mins: event ticket link changed.",
+      "Prima Facie (15) 109 mins performance (2027-01-14): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=14/01/27PFM to https://www.electricpalace.org.uk/book/?webEventId=14%2F01%2F27PFM.",
+      "Prima Facie (15) 109 mins performance (2027-01-07): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=07/01/27PF to https://www.electricpalace.org.uk/book/?webEventId=07%2F01%2F27PF.",
+      "Primetime (15) 110 mins: event ticket link changed.",
+      "Primetime (15) 110 mins performance (2027-01-28): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=28/01/27P to https://www.electricpalace.org.uk/book/?webEventId=28%2F01%2F27P.",
+      "RB&O Alice’s Adventures in Wonderland (12 TBC) 170 mins: event ticket link changed.",
+      "RB&O Alice’s Adventures in Wonderland (12 TBC) 170 mins performance (2027-03-28): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=28/03/27AAW to https://www.electricpalace.org.uk/book/?webEventId=28%2F03%2F27AAW.",
+      "RB&O Romeo & Juliet (12 TBC) 170 mins: event ticket link changed.",
+      "RB&O Romeo & Juliet (12 TBC) 170 mins performance (2027-05-30): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=30/05/27RJ to https://www.electricpalace.org.uk/book/?webEventId=30%2F05%2F27RJ.",
+      "RB&O Swan Lake (12 TBC) 205 mins: event ticket link changed.",
+      "RB&O Swan Lake (12 TBC) 205 mins performance (2027-04-25): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=25/04/27SL to https://www.electricpalace.org.uk/book/?webEventId=25%2F04%2F27SL.",
+      "RB&O: Tosca (12 TBC) 195 mins: event ticket link changed.",
+      "RB&O: Tosca (12 TBC) 195 mins performance (2027-05-09): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=09/05/27T to https://www.electricpalace.org.uk/book/?webEventId=09%2F05%2F27T.",
+      "Screening: NTL – Hay Fever (PG) (126 mins): event ticket link changed.",
+      "Screening: NTL – Hay Fever (PG) (126 mins) performance (2027-01-17): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=17/01/27HFM to https://www.electricpalace.org.uk/book/?webEventId=17%2F01%2F27HFM.",
+      "Screening: NTL – Hay Fever (PG) (126 mins) performance (2027-01-14): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=14/01/27HF to https://www.electricpalace.org.uk/book/?webEventId=14%2F01%2F27HF.",
+      "Shaun Ryder – You’re Twistin’ My Melon, Man: event ticket link changed.",
+      "Shaun Ryder – You’re Twistin’ My Melon, Man performance (2027-10-21): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=21/10/27SR to https://www.electricpalace.org.uk/book/?webEventId=21%2F10%2F27SR.",
+      "SHERLOCK HOLMES DOUBLE BILL: A STUDY IN SCARLET & THE VALLEY OF FEAR – radio plays live on stage: event ticket link changed.",
+      "SHERLOCK HOLMES DOUBLE BILL: A STUDY IN SCARLET & THE VALLEY OF FEAR – radio plays live on stage performance (2027-05-27): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=27/05/27SH to https://www.electricpalace.org.uk/book/?webEventId=27%2F05%2F27SH.",
+      "Simon Fowler:The Ocean Colour Scene Songbook… and beyond: event ticket link changed.",
+      "Simon Fowler:The Ocean Colour Scene Songbook… and beyond performance (2027-04-21): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=30/04/26SF to https://www.electricpalace.org.uk/book/?webEventId=30%2F04%2F26SF.",
+      "Steeleye Span: event ticket link changed.",
+      "Steeleye Span performance (2027-05-06): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=06/05/27SS to https://www.electricpalace.org.uk/book/?webEventId=06%2F05%2F27SS.",
+      "The Comedy Store – Bridport: event ticket link changed.",
+      "The Comedy Store – Bridport performance (2027-11-12): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=12/11/27CS to https://www.electricpalace.org.uk/book/?webEventId=12%2F11%2F27CS.",
+      "The Comedy Store – Bridport performance (2027-05-14): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=14/05/27CS to https://www.electricpalace.org.uk/book/?webEventId=14%2F05%2F27CS.",
+      "The Comedy Store – Bridport performance (2027-12-10): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=10/12/27CS to https://www.electricpalace.org.uk/book/?webEventId=10%2F12%2F27CS.",
+      "The Comedy Store – Bridport performance (2027-03-19): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=19/03/27CS to https://www.electricpalace.org.uk/book/?webEventId=19%2F03%2F27CS.",
+      "The Comedy Store – Bridport performance (2027-09-24): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=24/09/27CS to https://www.electricpalace.org.uk/book/?webEventId=24%2F09%2F27CS.",
+      "The Makings of a Murderer – Fatal Mistake: event ticket link changed.",
+      "The Makings of a Murderer – Fatal Mistake performance (2027-01-22): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=22/01/27MOM to https://www.electricpalace.org.uk/book/?webEventId=22%2F01%2F27MOM.",
+      "The Smyths + Billy Blagg: event ticket link changed.",
+      "The Smyths + Billy Blagg performance (2027-01-09): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=09/01/27TS to https://www.electricpalace.org.uk/book/?webEventId=09%2F01%2F27TS.",
+      "The Specials Ltd + Support: event ticket link changed.",
+      "The Specials Ltd + Support performance (2027-06-19): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=19/06/27TSL to https://www.electricpalace.org.uk/book/?webEventId=19%2F06%2F27TSL.",
+      "The Style Councillors ‘Café Bleu’ Tour: event ticket link changed.",
+      "The Style Councillors ‘Café Bleu’ Tour performance (2027-02-19): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=19/02/27TSC to https://www.electricpalace.org.uk/book/?webEventId=19%2F02%2F27TSC.",
+      "The Unravelling Wilburys: event ticket link changed.",
+      "The Unravelling Wilburys performance (2027-05-08): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=08/05/27TUW to https://www.electricpalace.org.uk/book/?webEventId=08%2F05%2F27TUW.",
+      "THE WITTERING WHITEHALLS: Recollections May Vary: event ticket link changed.",
+      "THE WITTERING WHITEHALLS: Recollections May Vary performance (2027-04-02): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=02/04/27WW to https://www.electricpalace.org.uk/book/?webEventId=02%2F04%2F27WW.",
+      "Thunderbirds – Are Go: event ticket link changed.",
+      "Thunderbirds – Are Go performance (2027-10-23): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=23/10/27T to https://www.electricpalace.org.uk/book/?webEventId=23%2F10%2F27T.",
+      "Tim Vine: Sillypun Valley: event ticket link changed.",
+      "Tim Vine: Sillypun Valley performance (2027-09-15): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=15/09/27TV to https://www.electricpalace.org.uk/book/?webEventId=15%2F09%2F27TV.",
+      "Tom Glover – Did You Watch That Reel I Sent You?: event ticket link changed.",
+      "Tom Glover – Did You Watch That Reel I Sent You? performance (2027-07-02): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=02/07/27TG to https://www.electricpalace.org.uk/book/?webEventId=02%2F07%2F27TG.",
+      "Wicker (15) 105 mins: event ticket link changed.",
+      "Wicker (15) 105 mins performance (2027-01-05): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=05/01/27W to https://www.electricpalace.org.uk/book/?webEventId=05%2F01%2F27W.",
+      "Wicker (15) 105 mins performance (2027-01-02): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=02/01/27WM to https://www.electricpalace.org.uk/book/?webEventId=02%2F01%2F27WM.",
+      "Wild Horse Nine (15) 117 mins: event ticket link changed.",
+      "Wild Horse Nine (15) 117 mins performance (2027-01-02): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=02/01/27WHN to https://www.electricpalace.org.uk/book/?webEventId=02%2F01%2F27WHN.",
+      "You Can See Everything (15) 175 mins: event ticket link changed.",
+      "You Can See Everything (15) 175 mins performance (2027-01-21): ticket link changed from https://www.electricpalace.org.uk/book/?webEventId=21/01/27YCSE to https://www.electricpalace.org.uk/book/?webEventId=21%2F01%2F27YCSE."
+    ],
+    "date_issues": [],
+    "event_groups": 69,
+    "listing_cards": 81,
+    "page_failures": [],
+    "ticket_links_unverified": [],
+    "upcoming_performances": 81
+  },
+  "feed": {
+    "approved_at": null,
+    "events": [
+      {
+        "category": "live",
+        "end_date": "2027-07-17",
+        "id": "ep-0b8515148aba2d",
+        "key": "a-band-called-malice|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/a-band-called-malice/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-07-17T19:00:00Z",
+            "date": "2027-07-17",
+            "date_source": "weekday_match:Sat 17 July",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/a-band-called-malice/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=17%2F07%2F27ABCM",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-07-17",
+        "status": "on-sale",
+        "summary": "Experience the explosive energy of A Band Called Malice – the UK’s premier celebration of the music of The Jam.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=17%2F07%2F27ABCM",
+        "title": "A Band Called Malice"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-15",
+        "id": "ep-24f92719445988",
+        "key": "a-talent-for-murder-15-106-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/a-talent-for-murder-15-106-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-15T19:30:00Z",
+            "date": "2027-01-15",
+            "date_source": "weekday_match:Fri 15 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/a-talent-for-murder-15-106-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=15%2F01%2F27ATFM",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-15",
+        "status": "on-sale",
+        "summary": "The film follows a mysterious young man from a New York publisher (Alden Ehrenreich) who is sent to Switzerland to persuade the renowned writer Patricia Highsmith (Helen Mirren) to write one final installment of the…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=15%2F01%2F27ATFM",
+        "title": "A Talent for Murder (15) 106 mins"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-05-29",
+        "id": "ep-cd33ca2ab24f81",
+        "key": "abba-gold|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/abba-gold/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-05-29T19:00:00Z",
+            "date": "2027-05-29",
+            "date_source": "weekday_match:Sat 29 May",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/abba-gold/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=29%2F05%2F27AG",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-05-29",
+        "status": "on-sale",
+        "summary": "Abba Gold comes to Bridport to give you a sensational 2 hr live show packed with all the hits and classics, all singing all dancing extravaganza, a must for any fan!",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=29%2F05%2F27AG",
+        "title": "ABBA GOLD"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-05-15",
+        "id": "ep-00ee5739dc531a",
+        "key": "albert-lee|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/albert-lee/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-05-15T19:00:00Z",
+            "date": "2027-05-15",
+            "date_source": "weekday_match:Sat 15 May",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/albert-lee/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=15%2F05%2F27AL",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-05-15",
+        "status": "on-sale",
+        "summary": "One of the most respected and renowned guitarists in music history, Albert Lee has worked with The Everly Brothers, Eric Clapton, Emmylou Harris and The Crickets over his long and illustrious career.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=15%2F05%2F27AL",
+        "title": "Albert Lee"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-06-12",
+        "id": "ep-991938de939c5f",
+        "key": "an-audience-with-sir-tony-robinson|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/an-audience-with-sir-tony-robinson/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-06-12T18:30:00Z",
+            "date": "2027-06-12",
+            "date_source": "weekday_match:Sat 12 June",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/an-audience-with-sir-tony-robinson/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=12%2F06%2F27TB",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-06-12",
+        "status": "on-sale",
+        "summary": "From much-loved comedy to ground-breaking history programmes, BAFTA award winning, Sir Tony Robinson is one of the UK’s most loved and distinctive figures on British television, a presence felt across generations.…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=12%2F06%2F27TB",
+        "title": "An Audience with Sir Tony Robinson"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-06-06",
+        "id": "ep-bf72ec012aa6ef",
+        "key": "an-intimate-evening-with-paul-young|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/songs-and-stories-an-intimate-evening-with-paul-young/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-06-06T18:30:00Z",
+            "date": "2027-06-06",
+            "date_source": "weekday_match:Sun 6 June",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/songs-and-stories-an-intimate-evening-with-paul-young/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=06%2F06%2F27PY",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-06-06",
+        "status": "on-sale",
+        "summary": "*TICKETS ON SALE FRIDAY 29TH MAY 10AM*",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=06%2F06%2F27PY",
+        "title": "An Intimate Evening With Paul Young"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-16",
+        "id": "ep-0e7d5b8bc311b5",
+        "key": "behemoth-15-127-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/behemoth-15-127-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-16T19:30:00Z",
+            "date": "2027-01-16",
+            "date_source": "weekday_match:Sat 16 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/behemoth-15-127-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16%2F01%2F27B",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-16",
+        "status": "on-sale",
+        "summary": "A gifted cellist, Alex Serian (Pedro Pascal), returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16%2F01%2F27B",
+        "title": "BEHEMOTH! (15) 127 mins"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-02-06",
+        "id": "ep-e794f33f3d342b",
+        "key": "bpp-frosted|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/bpp-frosted-03-02-27/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-02-03T19:30:00Z",
+            "date": "2027-02-03",
+            "date_source": "event_url_date:-03-02-27/",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/bpp-frosted-03-02-27/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=03%2F02%2F27F",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-02-04T13:30:00Z",
+            "date": "2027-02-04",
+            "date_source": "event_url_date:-04-02-27-",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/bpp-frosted-04-02-27-matinee/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=04%2F02%2F27M",
+            "time": "13:30",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-02-04T19:30:00Z",
+            "date": "2027-02-04",
+            "date_source": "event_url_date:-04-02-27/",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/bpp-frosted-04-02-27/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=04%2F02%2F27F",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-02-05T19:30:00Z",
+            "date": "2027-02-05",
+            "date_source": "event_url_date:-05-02-27/",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/bpp-frosted-05-02-27/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=05%2F02%2F27F",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-02-06T13:30:00Z",
+            "date": "2027-02-06",
+            "date_source": "event_url_date:-06-02-27-",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/bpp-frosted-06-02-27-matinee/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=06%2F02%2F27M",
+            "time": "13:30",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-02-06T19:30:00Z",
+            "date": "2027-02-06",
+            "date_source": "event_url_date:-06-02-27/",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/bpp-frosted-06-02-27/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=06%2F02%2F27FF",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-02-03",
+        "status": "on-sale",
+        "summary": "*This performance contains haze, smoke and strobe effect lighting.*",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=03%2F02%2F27F",
+        "title": "BPP: Frosted"
+      },
+      {
+        "category": "other",
+        "end_date": "2027-06-26",
+        "id": "ep-db59984ded18b4",
+        "key": "celine-my-heart-will-go-on|other",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/celine-my-heart-will-go-on/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-06-26T18:30:00Z",
+            "date": "2027-06-26",
+            "date_source": "weekday_match:Sat 26 June",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/celine-my-heart-will-go-on/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=26%2F06%2F27C",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-06-26",
+        "status": "on-sale",
+        "summary": "Step into the world of Celine Dion like never before with My Heart Will Go On , a breathtaking concert experience that brings the legendary singer’s iconic hits to life. This electrifying production has been wowing…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=26%2F06%2F27C",
+        "title": "Celine: My Heart Will Go On"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-02-27",
+        "id": "ep-4fa43367ab8da1",
+        "key": "children-of-blood-and-bone-12a-147-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/children-of-blood-and-bone-12a-147-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-02-27T19:30:00Z",
+            "date": "2027-02-27",
+            "date_source": "weekday_match:Sat 27 February",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/children-of-blood-and-bone-12a-147-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=27%2F02%2F27CBB",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-02-27",
+        "status": "on-sale",
+        "summary": "*ON SALE FRIDAY 8TH JANUARY*",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=27%2F02%2F27CBB",
+        "title": "Children of Blood and Bone (12A) 147 mins"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-03-27",
+        "id": "ep-68829f848c31df",
+        "key": "china-crisis|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/china-crisis/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-27T20:00:00Z",
+            "date": "2027-03-27",
+            "date_source": "weekday_match:Sat 27 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/china-crisis/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=27%2F03%2F27CC",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-27",
+        "status": "on-sale",
+        "summary": "LOVE IS . . . ah yes, do you remember those little cartoons that were everywhere when we were younger, the ones depicting all the simple ways and places love could be found? Well, as we see it, in 2027 LOVE IS… that…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=27%2F03%2F27CC",
+        "title": "China Crisis"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-10-14",
+        "id": "ep-3aabd9fa170e62",
+        "key": "count-arthur-strong-and-it-s-goodnight-from-me|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/count-arthur-strong-and-its-goodnight-from-me/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-10-14T19:00:00Z",
+            "date": "2027-10-14",
+            "date_source": "weekday_match:Thu 14 October",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/count-arthur-strong-and-its-goodnight-from-me/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=14%2F10%2F27CAS",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-10-14",
+        "status": "on-sale",
+        "summary": "The second part of Count Arthur Strongs ’ Farewell Tour of the World (Including the north east).",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=14%2F10%2F27CAS",
+        "title": "Count Arthur Strong – And It’s Goodnight From Me!"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-06-17",
+        "id": "ep-7bdfc752e79710",
+        "key": "del-amitri-45-years-of-modest-failure|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/del-amitri-45-years-of-modest-failure/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-06-17T18:30:00Z",
+            "date": "2027-06-17",
+            "date_source": "weekday_match:Thu 17 June",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/del-amitri-45-years-of-modest-failure/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=17%2F06%2F27DA",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-06-17",
+        "status": "on-sale",
+        "summary": "MEET & GREET tickets available – includes front seats, pre-show meet’n’greet, goody bag, autograph/photograph.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=17%2F06%2F27DA",
+        "title": "Del Amitri – 45 Years Of Modest Failure"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-23",
+        "id": "ep-4cea810a0a0dce",
+        "key": "dune-part-three-12a-150-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/dune-part-three-cert-tbc-150-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-23T19:30:00Z",
+            "date": "2027-01-23",
+            "date_source": "weekday_match:Sat 23 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/dune-part-three-cert-tbc-150-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=23%2F01%2F27DP",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-23",
+        "status": "on-sale",
+        "summary": "Starring Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson and Javier Bardem.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=23%2F01%2F27DP",
+        "title": "Dune: Part Three (12A) 150 mins"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-03-13",
+        "id": "ep-1202f3ffc80662",
+        "key": "elo-again|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/elo-again/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-13T19:30:00Z",
+            "date": "2027-03-13",
+            "date_source": "weekday_match:Sat 13 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/elo-again/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=13%2F03%2F27EA",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-13",
+        "status": "on-sale",
+        "summary": "‘DIRECT FROM THE WEST END’ ELO Again are back with their stunning ‘BACK to the BLUE’ Tour celebrating the truly universal music of Jeff Lynne and the Electric Light Orchestra.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=13%2F03%2F27EA",
+        "title": "ELO Again"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-02-20",
+        "id": "ep-500159f5c469ad",
+        "key": "ep-backstage-tours|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/ep-backstage-tours-20-03-27/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-02-20T11:00:00Z",
+            "date": "2027-02-20",
+            "date_source": "weekday_match:Sat 20 February",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/ep-backstage-tours-20-03-27/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=20%2F03%2F27BST",
+            "time": "11:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-02-20",
+        "status": "on-sale",
+        "summary": "Fancy a peek behind the plush velvet curtains of a theatrical gem built in 1926? Intrigued to see how a theatre works and discover its secrets?",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=20%2F03%2F27BST",
+        "title": "EP Backstage Tours"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-08",
+        "id": "ep-ba1afefb7ee094",
+        "key": "focker-in-law-12a-106-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/focker-in-law-12a-106-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-08T19:30:00Z",
+            "date": "2027-01-08",
+            "date_source": "weekday_match:Fri 8 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/focker-in-law-12a-106-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=08%2F01%2F27FIL",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-08",
+        "status": "on-sale",
+        "summary": "This November, comedy icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Niro reunite, joined by Grammy winner and Oscar® nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=08%2F01%2F27FIL",
+        "title": "Focker-In-Law (12A) 106 mins"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-03-23",
+        "id": "ep-bcf2a1e5b38387",
+        "key": "foyer-sessions-adam-sweet|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/foyer-sessions-adam-sweet/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-23T19:00:00Z",
+            "date": "2027-03-23",
+            "date_source": "weekday_match:Tue 23 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/foyer-sessions-adam-sweet/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=23%2F03%2F27AS",
+            "time": "19:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-23",
+        "status": "on-sale",
+        "summary": "Jazz Jurassica presents, as part of Bridport – Birth of the Cool.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=23%2F03%2F27AS",
+        "title": "Foyer Sessions: Adam Sweet"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-02-09",
+        "id": "ep-9b51cad6b9334b",
+        "key": "foyer-sessions-joanna-cooke|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/foyer-sessions-joanna-cooke-2/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-02-09T19:00:00Z",
+            "date": "2027-02-09",
+            "date_source": "weekday_match:Tue 9 February",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/foyer-sessions-joanna-cooke-2/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09%2F02%2F27JC",
+            "time": "19:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-02-09",
+        "status": "on-sale",
+        "summary": "Joanna Cooke returns to the Electric Palace by popular demand to kick off its new 2027 series of increasingly popular foyer sessions. Joanna is the local gal with a big voice, bags of raw emotion, alongside deep…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09%2F02%2F27JC",
+        "title": "Foyer Sessions: Joanna Cooke"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-03-09",
+        "id": "ep-1b9cc5ff92b330",
+        "key": "foyer-sessions-leigh-coleman|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/foyer-sessions-leigh-coleman/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-09T19:00:00Z",
+            "date": "2027-03-09",
+            "date_source": "weekday_match:Tue 9 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/foyer-sessions-leigh-coleman/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09%2F03%2F27LC",
+            "time": "19:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-09",
+        "status": "on-sale",
+        "summary": "Jazz Jurassica presents, as part of Bridport – Birth of the Cool.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09%2F03%2F27LC",
+        "title": "Foyer Sessions: Leigh Coleman"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-03-30",
+        "id": "ep-d160667f9247da",
+        "key": "foyer-sessions-marvin-muoneke|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/foyer-sessions-marvin-muoneke/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-30T18:00:00Z",
+            "date": "2027-03-30",
+            "date_source": "weekday_match:Tue 30 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/foyer-sessions-marvin-muoneke/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=30%2F03%2F27MM",
+            "time": "19:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-30",
+        "status": "on-sale",
+        "summary": "Jazz Jurassica presents, as part of Bridport – Birth of the Cool.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=30%2F03%2F27MM",
+        "title": "Foyer Sessions: Marvin Muoneke"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-03-20",
+        "id": "ep-6f78a670c292e8",
+        "key": "foyer-sessions-rhoda-dakar-dj-set-dj-santa|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/foyer-sessions-rhoda-dakar-dj-set-support/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-20T20:00:00Z",
+            "date": "2027-03-20",
+            "date_source": "weekday_match:Sat 20 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/foyer-sessions-rhoda-dakar-dj-set-support/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=20%2F03%2F27RD",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-20",
+        "status": "on-sale",
+        "summary": "Rhoda Dakar , a pioneering icon of the British 2-Tone ska movement and the legendary former frontwoman of The Bodysnatchers, has seamlessly translated her decades of musical heritage into a highly acclaimed career.…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=20%2F03%2F27RD",
+        "title": "Foyer Sessions: Rhoda Dakar DJ Set + DJ SANTA"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-03-18",
+        "id": "ep-74acae14a80b0f",
+        "key": "francis-rossi-songbook-quo-past-present-future|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/francis-rossi-songbook-quo-past-present-future/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-18T19:30:00Z",
+            "date": "2027-03-18",
+            "date_source": "weekday_match:Thu 18 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/francis-rossi-songbook-quo-past-present-future/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=18%2F06%2F27FR",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-18",
+        "status": "on-sale",
+        "summary": "*TICKETS ON SALE FRIDAY 10AM*",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=18%2F06%2F27FR",
+        "title": "Francis Rossi ‘Songbook: Quo – Past, Present, Future’"
+      },
+      {
+        "category": "film",
+        "end_date": "2026-12-23",
+        "id": "ep-9661b708f049d0",
+        "key": "free-film-its-a-wonderful-life-u-1946-130-mins|film",
+        "link_kind": null,
+        "official_url": "https://www.electricpalace.org.uk/events/event/free-film-its-a-wonderful-life-u-1946-130-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2026-12-23T14:00:00Z",
+            "date": "2026-12-23",
+            "date_source": "weekday_match:Wed 23 December",
+            "link_kind": null,
+            "official_url": "https://www.electricpalace.org.uk/events/event/free-film-its-a-wonderful-life-u-1946-130-mins/",
+            "sold_out": true,
+            "status": "sold_out",
+            "ticket_url": null,
+            "time": "14:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2026-12-23",
+        "status": "sold_out",
+        "summary": "*We kindly ask ticket holders to bring along a item (non-perishable foodstuffs and toiletries) to support the Bridport Food Bank, where there will be a collection point here that afternoon.*",
+        "ticket_url": null,
+        "title": "FREE FILM -Its A Wonderful Life (U) (1946) 130 mins"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-03-20",
+        "id": "ep-7c69475ef7b8ea",
+        "key": "hats-off-to-harlem|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/hats-off-to-harlem/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-20T14:00:00Z",
+            "date": "2027-03-20",
+            "date_source": "weekday_match:Sat 20 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/hats-off-to-harlem/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=20%2F03%2F27HOTH",
+            "time": "14:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-20",
+        "status": "on-sale",
+        "summary": "One iconic photo. One Film. One Concert.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=20%2F03%2F27HOTH",
+        "title": "Hats Off to Harlem"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-16",
+        "id": "ep-a1eeaf19f53471",
+        "key": "hexed-pg-109-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/hexed-pg-tbc-109-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-16T14:00:00Z",
+            "date": "2027-01-16",
+            "date_source": "weekday_match:Sat 16 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/hexed-pg-tbc-109-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16%2F01%2F27H",
+            "time": "14:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-16",
+        "status": "on-sale",
+        "summary": "In DISNEY’S HEXED, an impulsive and unconventional teenage girl named Billie Doe (voiced by Hailee Steinfeld) discovers secret magical abilities which, once unleashed, hurtle her out of suburbia and into a…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16%2F01%2F27H",
+        "title": "Hexed (PG) 109 mins"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-05-26",
+        "id": "ep-663089ff502866",
+        "key": "hothouse-flowers|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/hot-house-flowers/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-05-26T18:30:00Z",
+            "date": "2027-05-26",
+            "date_source": "weekday_match:Wed 26 May",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/hot-house-flowers/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=26%2F05%2F27HHF",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-05-26",
+        "status": "on-sale",
+        "summary": "*ON SALE FRIDAY 10AM*",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=26%2F05%2F27HHF",
+        "title": "Hothouse Flowers"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-02-12",
+        "id": "ep-5d4f947593cd46",
+        "key": "ink-15-116-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/ink-15-116-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-02-12T19:30:00Z",
+            "date": "2027-02-12",
+            "date_source": "weekday_match:Fri 12 February",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/ink-15-116-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=12%2F02%2F27I",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-02-12",
+        "status": "on-sale",
+        "summary": "An explosive cinematic rollercoaster about a group of visionaries and misfits who had an idea for a new kind of news – one that would give the people what they want and would change the face of the world we live in…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=12%2F02%2F27I",
+        "title": "Ink (15) 116 mins"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-05-13",
+        "id": "ep-8566a4e0dc612a",
+        "key": "john-kearns-tilting-at-windmills|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/john-kearns-tilting-at-windmills/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-05-13T18:30:00Z",
+            "date": "2027-05-13",
+            "date_source": "weekday_match:Thu 13 May",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/john-kearns-tilting-at-windmills/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=13%2F05%2F27JK",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-05-13",
+        "status": "on-sale",
+        "summary": "Tilting at Windmills, the brand-new stand-up show from Taskmaster alumni and double Edinburgh Comedy Award Winner, John Kearns , is extending into 2027.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=13%2F05%2F27JK",
+        "title": "John Kearns Tilting at Windmills"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-04-22",
+        "id": "ep-957a60438b3e2b",
+        "key": "john-lydon|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/john-lydon/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-04-22T18:30:00Z",
+            "date": "2027-04-22",
+            "date_source": "weekday_match:Thu 22 April",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/john-lydon/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=22%2F04%2F27JL",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-04-22",
+        "status": "on-sale",
+        "summary": "ON SALE FRIDAY 20TH MARCH 10AM",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=22%2F04%2F27JL",
+        "title": "John Lydon"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-06-04",
+        "id": "ep-00e63bd2fbe159",
+        "key": "johnny-hates-jazz|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/johnny-hates-jazz/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-06-04T19:00:00Z",
+            "date": "2027-06-04",
+            "date_source": "weekday_match:Fri 4 June",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/johnny-hates-jazz/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=04%2F06%2F27JHJ",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-06-04",
+        "status": "on-sale",
+        "summary": "*TICKETS ON SALE FRIDAY 10AM*",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=04%2F06%2F27JHJ",
+        "title": "Johnny Hates Jazz"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-04-09",
+        "id": "ep-1b78125a8bdfbf",
+        "key": "joni-mitchell-s-blue-an-evening-in-laurel-canyon|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/joni-mitchells-blue-an-evening-in-laurel-canyon/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-04-09T18:30:00Z",
+            "date": "2027-04-09",
+            "date_source": "weekday_match:Fri 9 April",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/joni-mitchells-blue-an-evening-in-laurel-canyon/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09%2F04%2F27JM",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-04-09",
+        "status": "on-sale",
+        "summary": "Overlooking the hustle and bustle of LA’s Sunset Strip, Laurel Canyon became the beating heart of a musical revolution during the 1960s and 70s – a secluded hillside community where songwriting giants gathered…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09%2F04%2F27JM",
+        "title": "Joni Mitchell’s Blue: An Evening in Laurel Canyon"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-03-07",
+        "id": "ep-98c89c5032da6f",
+        "key": "king-king-acoustic-katie-and-the-bad-sign|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/king-king-acoustic-2/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-07T19:30:00Z",
+            "date": "2027-03-07",
+            "date_source": "weekday_match:Sun 7 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/king-king-acoustic-2/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=07%2F03%2F27KKA",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-07",
+        "status": "on-sale",
+        "summary": "Jonny and I are very excited to be coming back out on the road to do a small acoustic tour! The great thing about playing the king king songs with just a piano and an acoustic guitar is that this is how the songs…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=07%2F03%2F27KKA",
+        "title": "King King Acoustic + Katie and The Bad Sign"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-03-26",
+        "id": "ep-a4cbbf4158618a",
+        "key": "lumos-presents-a-hans-zimmer-john-williams-candlelight-experience|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/lumos-presents-a-hans-zimmer-john-williams-candlelight-experience/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-26T19:00:00Z",
+            "date": "2027-03-26",
+            "date_source": "weekday_match:Fri 26 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/lumos-presents-a-hans-zimmer-john-williams-candlelight-experience/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=26%2F03%2F27L",
+            "time": "19:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-26",
+        "status": "on-sale",
+        "summary": "Experience the iconic film scores of Hans Zimmer and John Williams, performed live by a talented ensemble and surrounded by thousands of warm, flickering candles. An unforgettable evening of cinematic music in a…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=26%2F03%2F27L",
+        "title": "Lumos presents: A Hans Zimmer & John Williams Candlelight Experience"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-03-16",
+        "id": "ep-23ff49fb856dd6",
+        "key": "mark-smith-hearts-of-oak|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/mark-smith-hearts-of-oak/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-16T19:30:00Z",
+            "date": "2027-03-16",
+            "date_source": "weekday_match:Tue 16 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/mark-smith-hearts-of-oak/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16%2F03%2F27MS",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-16",
+        "status": "on-sale",
+        "summary": "VIP MEET & GREET tickets available – There are a limited number of VIP Tickets to Meet & Greet Mark – an exclusive session to evaluate and value your family’s medals.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16%2F03%2F27MS",
+        "title": "Mark Smith: Hearts of Oak"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-04-16",
+        "id": "ep-a3cbe962e116c8",
+        "key": "martha-tilston-support|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/martha-tilston-support/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-04-16T19:00:00Z",
+            "date": "2027-04-16",
+            "date_source": "weekday_match:Fri 16 April",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/martha-tilston-support/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16%2F04%2F27MT",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-04-16",
+        "status": "on-sale",
+        "summary": "“Martha Tilston has carved her niche with sharp, original songs that dissect the modern world. She captures both the harshness and enchantment of life” – The Guardian",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=16%2F04%2F27MT",
+        "title": "Martha Tilston + Support"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-04-10",
+        "id": "ep-339f12ab00fe14",
+        "key": "martin-kemp-s-back-to-the-80-s-party|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/martin-kemps-back-to-the-80s-party/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-04-10T19:30:00Z",
+            "date": "2027-04-10",
+            "date_source": "weekday_match:Sat 10 April",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/martin-kemps-back-to-the-80s-party/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=10%2F04%2F27MK",
+            "time": "20:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-04-10",
+        "status": "on-sale",
+        "summary": "Martin Kemp’s Back To The 80s Party returns to Bridport Electric Palace on Saturday 10th April 2027!",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=10%2F04%2F27MK",
+        "title": "Martin Kemp’s Back to the 80’s Party"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-02-26",
+        "id": "ep-f7049d1d67c1aa",
+        "key": "mike-wozniak-the-bench|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/mike-wozniak-the-bench-26-02-27/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-02-26T20:00:00Z",
+            "date": "2027-02-26",
+            "date_source": "event_url_date:-26-02-27/",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/mike-wozniak-the-bench-26-02-27/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=26%2F02%2F27MW",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-02-26",
+        "status": "on-sale",
+        "summary": "*TICKETS ON SALE FRIDAY 5 JUNE 10AM*",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=26%2F02%2F27MW",
+        "title": "Mike Wozniak: The Bench"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-02-18",
+        "id": "ep-ae2687a2b3c490",
+        "key": "ntl-the-motive-and-the-cue-encore-15-180-mins-tbc|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/ntl-the-motive-and-the-cue-encore-15-180-mins-tbc/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-02-18T19:00:00Z",
+            "date": "2027-02-18",
+            "date_source": "weekday_match:Thu 18 February",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/ntl-the-motive-and-the-cue-encore-15-180-mins-tbc/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=18%2F02%2F27MATC",
+            "time": "19:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-02-18",
+        "status": "on-sale",
+        "summary": "by Jack Thorne",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=18%2F02%2F27MATC",
+        "title": "NTL: The Motive and the Cue (Encore) (15) 180 mins TBC"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-03-25",
+        "id": "ep-82d400ecf6ad9d",
+        "key": "ntl-who-s-afraid-of-virginia-woolf-15-tbc-220-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/ntl-whos-afraid-of-virginia-woolf-15-tbc-220-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-25T19:00:00Z",
+            "date": "2027-03-25",
+            "date_source": "weekday_match:Thu 25 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/ntl-whos-afraid-of-virginia-woolf-15-tbc-220-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=25%2F03%2F27VW",
+            "time": "19:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-25",
+        "status": "on-sale",
+        "summary": "Who’s Afraid of Virginia Woolf? by Edward Albee directed by Marianne Elliott",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=25%2F03%2F27VW",
+        "title": "NTL: Who’s Afraid of Virginia Woolf? (15 TBC) 220 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-06",
+        "id": "ep-8f7be01060d52a",
+        "key": "onwards-sideways-15-115-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/onwards-sideways-15-115-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-06T19:30:00Z",
+            "date": "2027-01-06",
+            "date_source": "weekday_match:Wed 6 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/onwards-sideways-15-115-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=06%2F01%2F27OS",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-06",
+        "status": "on-sale",
+        "summary": "Tony Evans is deputy head of a primary school. Emma Dretzin is a musician and composer, and single mother of two daughters.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=06%2F01%2F27OS",
+        "title": "Onwards & Sideways (15) 115 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-02-13",
+        "id": "ep-b932060c6a3174",
+        "key": "paper-tiger-15-114-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/paper-tiger-15-114-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-02-13T19:30:00Z",
+            "date": "2027-02-13",
+            "date_source": "weekday_match:Sat 13 February",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/paper-tiger-15-114-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=13%2F02%2F27PT",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-02-13",
+        "status": "on-sale",
+        "summary": "Starring Adam Driver, Scarlett Johansson and Miles Teller.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=13%2F02%2F27PT",
+        "title": "Paper Tiger (15) 114 mins"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-04-08",
+        "id": "ep-310e85713bd069",
+        "key": "paul-lamb-the-king-snakes|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/paul-lamb-the-king-snakes/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-04-08T18:30:00Z",
+            "date": "2027-04-08",
+            "date_source": "weekday_match:Thu 8 April",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/paul-lamb-the-king-snakes/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=08%2F04%2F27PL",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-04-08",
+        "status": "on-sale",
+        "summary": "Paul Lamb is known by aficionados and music press around the world as a foremost blues harmonica exponent, forging himself a place in the history books as one of the greatest players of our time. Countless awards…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=08%2F04%2F27PL",
+        "title": "Paul Lamb & The King Snakes"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-14",
+        "id": "ep-7ff66ad34cf9c9",
+        "key": "prima-facie-15-109-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/prima-facie-15-109-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-07T19:30:00Z",
+            "date": "2027-01-07",
+            "date_source": "weekday_match:Thu 7 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/prima-facie-15-109-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=07%2F01%2F27PF",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-01-14T14:00:00Z",
+            "date": "2027-01-14",
+            "date_source": "weekday_match:Thu 14 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/prima-facie-15-109-mins-matinee/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=14%2F01%2F27PFM",
+            "time": "14:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-07",
+        "status": "on-sale",
+        "summary": "Audience Advice: this film contains themes and scenes of sexual assault.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=07%2F01%2F27PF",
+        "title": "Prima Facie (15) 109 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-28",
+        "id": "ep-492031e66513b0",
+        "key": "primetime-15-110-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/primetime-15-110-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-28T19:30:00Z",
+            "date": "2027-01-28",
+            "date_source": "weekday_match:Thu 28 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/primetime-15-110-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=28%2F01%2F27P",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-28",
+        "status": "on-sale",
+        "summary": "Starring Robert Pattinson, Phoebe Bridgers, Merritt Wever, Sean Bridgers, Skyler Gisondo, Matthew Maher, Anna Faris and Bokeem Woodbine.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=28%2F01%2F27P",
+        "title": "Primetime (15) 110 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-03-28",
+        "id": "ep-22943199d48e43",
+        "key": "rb-o-alice-s-adventures-in-wonderland-12-tbc-170-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/rbo-alices-adventures-in-wonderland-12-tbc-170-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-28T13:00:00Z",
+            "date": "2027-03-28",
+            "date_source": "weekday_match:Sun 28 March",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/rbo-alices-adventures-in-wonderland-12-tbc-170-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=28%2F03%2F27AAW",
+            "time": "14:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-28",
+        "status": "on-sale",
+        "summary": "At a garden party on a sunny afternoon, Alice is surprised to see her parents’ friend Lewis Carroll transform into a white rabbit. When she follows him down a rabbit hole, events become curiouser and curiouser…As…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=28%2F03%2F27AAW",
+        "title": "RB&O Alice’s Adventures in Wonderland (12 TBC) 170 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-02-23",
+        "id": "ep-8f8f6d3429d16f",
+        "key": "rb-o-cos-fan-tutte-12-tbc-210-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/rbo-cosi-fan-tutte-12-tbc-210-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-02-23T18:45:00Z",
+            "date": "2027-02-23",
+            "date_source": "weekday_match:Tue 23 February",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/rbo-cosi-fan-tutte-12-tbc-210-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=23%2F02%2F26CFT",
+            "time": "18:45",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-02-23",
+        "status": "on-sale",
+        "summary": "Sung in Italian with English subtitles.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=23%2F02%2F26CFT",
+        "title": "RB&O Così Fan Tutte (12 TBC) 210 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-05-30",
+        "id": "ep-aeefc61a6b30fd",
+        "key": "rb-o-romeo-juliet-12-tbc-170-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/rbo-romeo-juliet-12-tbc-170-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-05-30T13:00:00Z",
+            "date": "2027-05-30",
+            "date_source": "weekday_match:Sun 30 May",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/rbo-romeo-juliet-12-tbc-170-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=30%2F05%2F27RJ",
+            "time": "14:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-05-30",
+        "status": "on-sale",
+        "summary": "The Capulets and Montagues are sworn enemies. Yet it is love at first sight for Romeo Montague and Juliet Capulet when they meet each other at the Capulet ball, into which Romeo has snuck. The two fall in love and…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=30%2F05%2F27RJ",
+        "title": "RB&O Romeo & Juliet (12 TBC) 170 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-04-25",
+        "id": "ep-1ab40e20922a7c",
+        "key": "rb-o-swan-lake-12-tbc-205-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/rbo-swan-lake-12-tbc-205-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-04-25T13:00:00Z",
+            "date": "2027-04-25",
+            "date_source": "weekday_match:Sun 25 April",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/rbo-swan-lake-12-tbc-205-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=25%2F04%2F27SL",
+            "time": "14:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-04-25",
+        "status": "on-sale",
+        "summary": "Princess Odette is bound by a curse, turned into a swan by the evil sorcerer Von Rothbart. The spell can only be broken by a pledge of eternal love. When she meets Prince Siegfried, he is immediately enamoured by her…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=25%2F04%2F27SL",
+        "title": "RB&O Swan Lake (12 TBC) 205 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-05-09",
+        "id": "ep-96291e3c30c967",
+        "key": "rb-o-tosca-12-tbc-195-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/rbo-tosca-12-tbc-195-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-05-09T13:00:00Z",
+            "date": "2027-05-09",
+            "date_source": "weekday_match:Sun 9 May",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/rbo-tosca-12-tbc-195-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09%2F05%2F27T",
+            "time": "14:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-05-09",
+        "status": "on-sale",
+        "summary": "Sung in Italian with English subtitles.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09%2F05%2F27T",
+        "title": "RB&O: Tosca (12 TBC) 195 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-17",
+        "id": "ep-a6787ac336b546",
+        "key": "screening-ntl-hay-fever-pg-126-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/screening-ntl-hay-fever-12a-tbc-160-mins-tbc/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-14T19:00:00Z",
+            "date": "2027-01-14",
+            "date_source": "weekday_match:Thu 14 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/screening-ntl-hay-fever-12a-tbc-160-mins-tbc/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=14%2F01%2F27HF",
+            "time": "19:00",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-01-17T14:00:00Z",
+            "date": "2027-01-17",
+            "date_source": "weekday_match:Sun 17 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/screening-ntl-hay-fever-12a-tbc-160-mins-tbc-matinee/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=17%2F01%2F27HFM",
+            "time": "14:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-14",
+        "status": "on-sale",
+        "summary": "*This production includes flashing lights, which may impact customers with photosensitive epilepsy.*",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=14%2F01%2F27HF",
+        "title": "Screening: NTL – Hay Fever (PG) (126 mins)"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-10-21",
+        "id": "ep-d36954ea508447",
+        "key": "shaun-ryder-you-re-twistin-my-melon-man|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/shaun-ryder-youre-twistin-my-melon-man/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-10-21T18:30:00Z",
+            "date": "2027-10-21",
+            "date_source": "weekday_match:Thu 21 October",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/shaun-ryder-youre-twistin-my-melon-man/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=21%2F10%2F27SR",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-10-21",
+        "status": "on-sale",
+        "summary": "MEET & GREET tickets available – includes front seats, pre-show meet’n’greet, goody bag, autograph/photograph.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=21%2F10%2F27SR",
+        "title": "Shaun Ryder – You’re Twistin’ My Melon, Man"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-05-27",
+        "id": "ep-b27bae96f0c1af",
+        "key": "sherlock-holmes-double-bill-a-study-in-scarlet-the-valley-of-fear-radio-plays-live-on-stage|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/sherlock-holmes-double-bill-a-study-in-scarlet-the-valley-of-fear-radio-plays-live-on-stage/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-05-27T18:30:00Z",
+            "date": "2027-05-27",
+            "date_source": "weekday_match:Thu 27 May",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/sherlock-holmes-double-bill-a-study-in-scarlet-the-valley-of-fear-radio-plays-live-on-stage/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=27%2F05%2F27SH",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-05-27",
+        "status": "on-sale",
+        "summary": "SHERLOCK HOLMES DOUBLE BILL: A STUDY IN SCARLET & THE VALLEY OF FEAR – radio plays live on stage",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=27%2F05%2F27SH",
+        "title": "SHERLOCK HOLMES DOUBLE BILL: A STUDY IN SCARLET & THE VALLEY OF FEAR – radio plays live on stage"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-04-21",
+        "id": "ep-15537ef7e65320",
+        "key": "simon-fowler-the-ocean-colour-scene-songbook-and-beyond|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/simon-fowler-the-ocean-colour-scene-songbook-and-beyond/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-04-21T18:30:00Z",
+            "date": "2027-04-21",
+            "date_source": "weekday_match:Wed 21 April",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/simon-fowler-the-ocean-colour-scene-songbook-and-beyond/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=30%2F04%2F26SF",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-04-21",
+        "status": "on-sale",
+        "summary": "MEET & GREET tickets available – includes front seats, pre-show meet’n’greet, goody bag, autograph/photograph.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=30%2F04%2F26SF",
+        "title": "Simon Fowler:The Ocean Colour Scene Songbook… and beyond"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-05-06",
+        "id": "ep-2c0ede63cc71b4",
+        "key": "steeleye-span|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/steeleye-span/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-05-06T19:00:00Z",
+            "date": "2027-05-06",
+            "date_source": "weekday_match:Thu 6 May",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/steeleye-span/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=06%2F05%2F27SS",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-05-06",
+        "status": "on-sale",
+        "summary": "For fifty-eight years, Steeleye Span have changed the face of folk music, taking it into the world of gold discs and international tours and establishing themselves as pioneers of British folk rock.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=06%2F05%2F27SS",
+        "title": "Steeleye Span"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-12-10",
+        "id": "ep-0359992d1ec305",
+        "key": "the-comedy-store-bridport|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/the-comedy-store-bridport-19-03-27/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-03-19T19:30:00Z",
+            "date": "2027-03-19",
+            "date_source": "event_url_date:-19-03-27/",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/the-comedy-store-bridport-19-03-27/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=19%2F03%2F27CS",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-05-14T18:30:00Z",
+            "date": "2027-05-14",
+            "date_source": "event_url_date:-14-05-27/",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/the-comedy-store-bridport-14-05-27/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=14%2F05%2F27CS",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-09-24T18:30:00Z",
+            "date": "2027-09-24",
+            "date_source": "event_url_date:-24-09-27/",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/the-comedy-store-bridport-24-09-27/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=24%2F09%2F27CS",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-11-12T19:30:00Z",
+            "date": "2027-11-12",
+            "date_source": "event_url_date:-12-11-27/",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/the-comedy-store-bridport-12-11-27/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=12%2F11%2F27CS",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-12-10T19:30:00Z",
+            "date": "2027-12-10",
+            "date_source": "event_url_date:-10-12-27/",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/the-comedy-store-bridport-10-12-27/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=10%2F12%2F27CS",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-03-19",
+        "status": "on-sale",
+        "summary": "With over 45 years’ experience in the business and as the premier name in comedy, The Comedy Store is renowned as a breeding ground for new comedy talent, and remains the place to see tomorrow’s stars today. The…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=19%2F03%2F27CS",
+        "title": "The Comedy Store – Bridport"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-01-22",
+        "id": "ep-57cfe6259c1636",
+        "key": "the-makings-of-a-murderer-fatal-mistake|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/the-makings-of-a-murderer-double-jeopardy/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-22T19:30:00Z",
+            "date": "2027-01-22",
+            "date_source": "weekday_match:Fri 22 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/the-makings-of-a-murderer-double-jeopardy/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=22%2F01%2F27MOM",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-22",
+        "status": "on-sale",
+        "summary": "THE MAKINGS OF A MURDERER: FATAL MISTAKE with Donal MacIntyre",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=22%2F01%2F27MOM",
+        "title": "The Makings of a Murderer – Fatal Mistake"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-01-09",
+        "id": "ep-905bdbaa073154",
+        "key": "the-smyths-billy-blagg|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/the-smyths-support/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-09T20:00:00Z",
+            "date": "2027-01-09",
+            "date_source": "weekday_match:Sat 9 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/the-smyths-support/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09%2F01%2F27TS",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-09",
+        "status": "on-sale",
+        "summary": "Forty years ago, The Smiths released The Queen Is Dead, an album that would come to define a generation. A ferocious blend of jangling guitars, mordant wit, and lyrical vulnerability, the 1986 record became a…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=09%2F01%2F27TS",
+        "title": "The Smyths + Billy Blagg"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-06-19",
+        "id": "ep-a5402aec876027",
+        "key": "the-specials-ltd-support|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/the-specials-ltd/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-06-19T19:00:00Z",
+            "date": "2027-06-19",
+            "date_source": "weekday_match:Sat 19 June",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/the-specials-ltd/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=19%2F06%2F27TSL",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-06-19",
+        "status": "on-sale",
+        "summary": "An AGMP Concerts presentation.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=19%2F06%2F27TSL",
+        "title": "The Specials Ltd + Support"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-02-19",
+        "id": "ep-a1e05144f19f5c",
+        "key": "the-style-councillors-caf-bleu-tour|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/the-style-councillors/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-02-19T20:00:00Z",
+            "date": "2027-02-19",
+            "date_source": "weekday_match:Fri 19 February",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/the-style-councillors/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=19%2F02%2F27TSC",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-02-19",
+        "status": "on-sale",
+        "summary": "‘Café Bleu’ Tour",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=19%2F02%2F27TSC",
+        "title": "The Style Councillors ‘Café Bleu’ Tour"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-05-08",
+        "id": "ep-9af25306550076",
+        "key": "the-unravelling-wilburys|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/the-unravelling-wilburys-2/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-05-08T19:00:00Z",
+            "date": "2027-05-08",
+            "date_source": "weekday_match:Sat 8 May",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/the-unravelling-wilburys-2/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=08%2F05%2F27TUW",
+            "time": "20:00",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-05-08",
+        "status": "on-sale",
+        "summary": "With a perfect mix of superb musicianship and comedy, the UNRAVELLING WILBURYS are brothers ‘Sticky’ Willy, Walter, Thumper, Blind Melon and Honky Tonk, who tell their unique story on how they became a tribute band.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=08%2F05%2F27TUW",
+        "title": "The Unravelling Wilburys"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-04-02",
+        "id": "ep-5a02e403928e55",
+        "key": "the-wittering-whitehalls-recollections-may-vary|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/the-wittering-whitehalls-recollections-may-vary/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-04-02T18:30:00Z",
+            "date": "2027-04-02",
+            "date_source": "weekday_match:Fri 2 April",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/the-wittering-whitehalls-recollections-may-vary/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02%2F04%2F27WW",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-04-02",
+        "status": "on-sale",
+        "summary": "Join Michael Whitehall as he meanders behind the scenes of his fifty years in show business, sharing stories and gossip, including a later life career as his son Jack Whitehall’s sidekick, on five series of their hit…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02%2F04%2F27WW",
+        "title": "THE WITTERING WHITEHALLS: Recollections May Vary"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-10-23",
+        "id": "ep-f057b8dc85397c",
+        "key": "thunderbirds-are-go|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/thunderbirds-are-go/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-10-23T18:30:00Z",
+            "date": "2027-10-23",
+            "date_source": "weekday_match:Sat 23 October",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/thunderbirds-are-go/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=23%2F10%2F27T",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-10-23",
+        "status": "on-sale",
+        "summary": "Thunderbirds – are GO. Anything can happen in the next half hour.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=23%2F10%2F27T",
+        "title": "Thunderbirds – Are Go"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-09-15",
+        "id": "ep-5ee43279711414",
+        "key": "tim-vine-sillypun-valley|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/tim-vine-sillypun-valley/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-09-15T18:30:00Z",
+            "date": "2027-09-15",
+            "date_source": "weekday_match:Wed 15 September",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/tim-vine-sillypun-valley/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=15%2F09%2F27TV",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-09-15",
+        "status": "on-sale",
+        "summary": "Leave the real world behind and come to Sillypun Valley. It’s Tim Vine with a barrage of new drivel. The joke conveyor belt is set to full speed. Expect daft gags by the handful, stupid props on an oblong table and a…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=15%2F09%2F27TV",
+        "title": "Tim Vine: Sillypun Valley"
+      },
+      {
+        "category": "live",
+        "end_date": "2027-07-02",
+        "id": "ep-5bade74b6d48e0",
+        "key": "tom-glover-did-you-watch-that-reel-i-sent-you|live",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/tom-glover-did-you-watch-that-reel-i-sent-you/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-07-02T18:30:00Z",
+            "date": "2027-07-02",
+            "date_source": "weekday_match:Fri 2 July",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/tom-glover-did-you-watch-that-reel-i-sent-you/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02%2F07%2F27TG",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-07-02",
+        "status": "on-sale",
+        "summary": "The UK’s most unlikely TikTok sensation, Tom Glover, embarks on his first UK tour!",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02%2F07%2F27TG",
+        "title": "Tom Glover – Did You Watch That Reel I Sent You?"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-02-11",
+        "id": "ep-48b2b39afdf98d",
+        "key": "werwulf-15-120-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/werwulf-15-120-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-02-11T19:30:00Z",
+            "date": "2027-02-11",
+            "date_source": "weekday_match:Thu 11 February",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/werwulf-15-120-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=11%2F02%2F27W",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-02-11",
+        "status": "on-sale",
+        "summary": "Witness Robert Eggers’ most visceral and haunting experience yet. Focus Features presents Werwulf, a harrowing tale of devotion, damnation and the devil within.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=11%2F02%2F27W",
+        "title": "Werwulf (15) 120 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-05",
+        "id": "ep-745ff2718ed3fe",
+        "key": "wicker-15-105-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/wicker-15-105-mins-matinee/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-02T14:00:00Z",
+            "date": "2027-01-02",
+            "date_source": "weekday_match:Sat 2 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/wicker-15-105-mins-matinee/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02%2F01%2F27WM",
+            "time": "14:00",
+            "timezone": "Europe/London"
+          },
+          {
+            "cutoff_at": "2027-01-05T19:30:00Z",
+            "date": "2027-01-05",
+            "date_source": "weekday_match:Tue 5 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/wicker-15-105-mins-2/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=05%2F01%2F27W",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-02",
+        "status": "on-sale",
+        "summary": "Starring Olivia Colman, Alexander Skarsgård, Peter Dinklage, Elizabeth Debicki, Richard E. Grant and Ella Bruccoleri.",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02%2F01%2F27WM",
+        "title": "Wicker (15) 105 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-02",
+        "id": "ep-71d90b6706ee2b",
+        "key": "wild-horse-nine-15-117-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/wild-horse-nine-15-tbc-117-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-02T19:30:00Z",
+            "date": "2027-01-02",
+            "date_source": "weekday_match:Sat 2 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/wild-horse-nine-15-tbc-117-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02%2F01%2F27WHN",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-02",
+        "status": "on-sale",
+        "summary": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island’s iconic statues, and as the longtime partners wrestle with…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=02%2F01%2F27WHN",
+        "title": "Wild Horse Nine (15) 117 mins"
+      },
+      {
+        "category": "film",
+        "end_date": "2027-01-21",
+        "id": "ep-a54d0464cf7f03",
+        "key": "you-can-see-everything-15-175-mins|film",
+        "link_kind": "official-event-booking",
+        "official_url": "https://www.electricpalace.org.uk/events/event/you-can-see-everything-cert-tbc-175-mins/",
+        "origin": "https://www.electricpalace.org.uk/whats-on/",
+        "performances": [
+          {
+            "cutoff_at": "2027-01-21T19:30:00Z",
+            "date": "2027-01-21",
+            "date_source": "weekday_match:Thu 21 January",
+            "link_kind": "official-event-booking",
+            "official_url": "https://www.electricpalace.org.uk/events/event/you-can-see-everything-cert-tbc-175-mins/",
+            "sold_out": false,
+            "status": "on-sale",
+            "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=21%2F01%2F27YCSE",
+            "time": "19:30",
+            "timezone": "Europe/London"
+          }
+        ],
+        "start_date": "2027-01-21",
+        "status": "on-sale",
+        "summary": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon…",
+        "ticket_url": "https://www.electricpalace.org.uk/book/?webEventId=21%2F01%2F27YCSE",
+        "title": "You Can See Everything (15) 175 mins"
+      }
+    ],
+    "feed": "no12-electric-palace",
+    "generated_at": "2026-12-22T18:26:51.798487Z",
+    "schema": 1,
+    "source_checked_at": "2026-12-22T18:26:51.798487Z",
+    "version": null,
+    "window": {
+      "end_date": "2028-01-26",
+      "start_date": "2026-12-22",
+      "timezone": "Europe/London"
+    }
+  },
+  "id": "20261222T182651-bac13d"
+}
